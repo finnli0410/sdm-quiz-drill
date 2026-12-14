@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SDM 考前讀本｜Sustainable Development &amp; Managerial Challenges</title>
+<style>
+
+:root{
+  --bg:#f4f1ea; --paper:#fffdf8; --ink:#25303b; --ink2:#5b6773; --ink3:#8a95a0;
+  --blue:#2f6fd6; --blue-bg:#e6efff;
+  --lblue:#3a9bd9; --lblue-bg:#eaf6fd;
+  --yellow:#e0a100; --yellow-bg:#fff7d6;
+  --green:#2e9e5b; --green-bg:#e7f7ec;
+  --purple:#8152c9; --purple-bg:#f1eafc;
+  --red:#e0573a; --red-bg:#fdece6;
+  --teal:#16968f; --teal-bg:#e1f5f3;
+  --grey:#8a8f96; --grey-bg:#fbfbf7;
+  --radius:16px;
+  --font:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei","Heiti TC",sans-serif;
+  --mono:"SF Mono",Menlo,Consolas,"Noto Sans Mono CJK TC",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.75;
+  background-image:radial-gradient(#e7e1d4 1px,transparent 1px);background-size:22px 22px}
+.en{color:var(--ink3);font-weight:400;font-size:.88em}
+body.zh-only .en{display:none}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid #e4ddcd;box-shadow:0 2px 10px rgba(60,50,30,.06)}
+.topbar .in{max-width:880px;margin:0 auto;padding:10px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.brand{font-weight:800;font-size:16px;white-space:nowrap}
+.brand b{color:var(--blue)}
+.topbar select{flex:1;min-width:170px;font:inherit;font-size:15px;padding:7px 10px;border-radius:10px;border:1.5px solid #d8cfbd;background:#fff;color:var(--ink)}
+.score{font-size:14px;background:var(--teal-bg);color:#0d6d68;border:1.5px solid var(--teal);border-radius:999px;padding:3px 12px;white-space:nowrap;font-weight:700}
+.langbtn{display:flex;border:1.5px solid #d8cfbd;border-radius:999px;overflow:hidden}
+.langbtn button{font:inherit;font-size:14px;border:0;background:#fff;padding:4px 12px;cursor:pointer;color:var(--ink2)}
+.langbtn button.on{background:var(--ink);color:#fff}
+.prog{height:5px;background:#ece5d6}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--teal),var(--green));transition:width .15s}
+/* layout */
+main{max-width:880px;margin:0 auto;padding:22px 16px 80px}
+.cover{background:linear-gradient(135deg,#2f6fd6,#16968f);color:#fff;border-radius:22px;padding:28px 26px;margin:8px 0 28px;box-shadow:0 8px 24px rgba(47,111,214,.25)}
+.cover h1{margin:0 0 6px;font-size:30px;line-height:1.3}
+.cover p{margin:6px 0;opacity:.95}
+.cover .en{color:#dff3ff}
+.cover .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.cover .chips span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:3px 12px;font-size:14px}
+.cover a{color:#fff}
+.unit{margin:0 0 46px}
+.uhead{display:flex;align-items:center;gap:14px;border-radius:18px;padding:14px 18px;color:#fff;margin-bottom:16px;box-shadow:0 6px 18px rgba(0,0,0,.10)}
+.uhead .badge{flex:none;width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.95);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;line-height:1}
+.uhead .badge small{font-size:11px;font-weight:700;opacity:.8;margin-bottom:3px}
+.uhead .badge b{font-size:22px}
+.uhead h2{margin:0;font-size:23px;line-height:1.35}
+.uhead h2 .en{color:rgba(255,255,255,.85);display:block;font-size:14px;font-weight:500}
+body.zh-only .uhead h2 .en{display:none}
+.uhead .calc{margin-left:auto;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:2px 10px;font-size:13px;white-space:nowrap}
+/* boxes */
+.box{position:relative;background:var(--paper);border-radius:var(--radius);border:2px solid #ddd;border-left-width:7px;padding:30px 18px 16px;margin:24px 0 18px;box-shadow:0 2px 8px rgba(60,50,30,.05)}
+.box>.tab{position:absolute;top:-14px;left:14px;font-size:14px;font-weight:800;padding:3px 12px;border-radius:10px;color:#fff;white-space:nowrap}
+.box>.tab .en{color:rgba(255,255,255,.85)}
+.box p{margin:6px 0}
+.box ul,.box ol{margin:6px 0;padding-left:1.3em}
+.box li{margin:3px 0}
+.goal{background:var(--blue-bg);border-color:var(--blue)} .goal>.tab{background:var(--blue)}
+.concept{background:var(--lblue-bg);border-color:var(--lblue)} .concept>.tab{background:var(--lblue)}
+.formula{background:var(--yellow-bg);border:2.5px solid var(--yellow);border-left-width:7px} .formula>.tab{background:var(--yellow);color:#3b2a00}
+.formula>.tab .en{color:#5c4600}
+.example{background:var(--green-bg);border-color:var(--green)} .example>.tab{background:var(--green)}
+.why{background:var(--purple-bg);border-color:var(--purple)} .why>.tab{background:var(--purple)}
+.trap{background:var(--red-bg);border-color:var(--red)} .trap>.tab{background:var(--red)}
+.mcq{background:var(--teal-bg);border-color:var(--teal)} .mcq>.tab{background:var(--teal)}
+.summary{background:#fff;border:2px solid var(--ink);border-left-width:7px} .summary>.tab{background:var(--ink)}
+.cheat{background:var(--grey-bg) repeating-linear-gradient(transparent,transparent 31px,#dfe3e8 31px,#dfe3e8 32px);border:2px dashed var(--grey);border-left:2px dashed var(--grey);font-family:"Kaiti TC","BiauKai","DFKai-SB","Noto Serif CJK TC",serif;line-height:32px;padding-top:34px}
+.cheat>.tab{background:var(--grey)}
+.cheat code{font-family:var(--mono);font-size:.92em}
+.why b,.trap b{color:inherit}
+.hl{background:linear-gradient(transparent 55%,#ffe27a 55%);padding:0 2px}
+.key{font-weight:800;color:var(--blue)}
+.src{font-size:13px;color:var(--ink3);margin-top:8px}
+.src::before{content:"📎 "}
+.tutor{display:inline-block;font-size:12.5px;background:#fff;border:1px solid var(--teal);color:#0d6d68;border-radius:999px;padding:0 10px;margin-bottom:6px}
+/* formula */
+.fbig{text-align:center;font-size:28px;font-weight:700;margin:6px 0 10px;font-family:"Times New Roman",var(--font);letter-spacing:.5px;overflow-x:auto}
+.fbig .frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 4px}
+.fbig .frac>span:first-child{border-bottom:2px solid var(--ink);padding:0 6px}
+.c1{color:#d2452a}.c2{color:#2f6fd6}.c3{color:#2e9e5b}.c4{color:#8152c9}.c5{color:#b07800}
+.annot{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.annot span{background:#fff;border:1.5px solid #ecd58a;border-radius:10px;padding:2px 10px;font-size:14.5px}
+.annot span b{font-family:"Times New Roman",serif;font-size:17px}
+/* flow */
+.flow{display:flex;align-items:stretch;gap:0;flex-wrap:nowrap;margin:10px 0;overflow-x:auto;padding-bottom:4px}
+.fnode{flex:1 1 0;min-width:96px;background:#fff;border:2px solid var(--lblue);border-radius:12px;padding:8px 8px;text-align:center;font-size:14.5px;line-height:1.45;display:flex;flex-direction:column;justify-content:center}
+.fnode b{display:block;font-size:12px;color:#fff;background:var(--lblue);border-radius:999px;margin:0 auto 4px;padding:0 8px;width:max-content}
+.fnode.end{border-color:var(--green)} .fnode.end b{background:var(--green)}
+.farr{flex:none;display:flex;align-items:center;justify-content:center;width:26px;color:var(--lblue);font-size:22px;font-weight:800}
+.farr::before{content:"➜"}
+.flow.back .farr::before{content:"⬅"}
+@media (max-width:640px){
+  .flow{flex-direction:column;overflow:visible}
+  .fnode{min-width:0}
+  .farr{width:auto;height:24px}
+  .farr::before{content:"⬇"}
+  .flow.back .farr::before{content:"⬆"}
+}
+/* compare */
+.cmp{width:100%;border-collapse:separate;border-spacing:0;margin:10px 0;font-size:15.5px;border-radius:12px;overflow:hidden;border:1.5px solid #d9d2c3;background:#fff}
+.cmp th,.cmp td{padding:8px 10px;vertical-align:top;border-bottom:1px solid #eee7d8;text-align:left}
+.cmp tr:last-child td{border-bottom:0}
+.cmp th{color:#fff;font-size:15px}
+.cmp th.a{background:var(--blue)} .cmp th.b{background:var(--red)} .cmp th.n{background:#6b7480}
+.cmp td.a{background:#f0f5ff} .cmp td.b{background:#fff2ee}
+.cmp td.lab{font-weight:700;color:var(--ink2);background:#faf8f3;width:28%}
+.tbl{width:100%;border-collapse:collapse;margin:8px 0;font-size:15.5px;background:#fff;border-radius:10px;overflow:hidden}
+.tbl th{background:#e9e3d6;text-align:left;padding:7px 10px}
+.tbl td{padding:7px 10px;border-top:1px solid #eee7d8;vertical-align:top}
+.wrap{overflow-x:auto}
+/* svg */
+.fig{background:#fff;border-radius:12px;border:1.5px solid #dfe8f2;padding:8px;margin:10px 0}
+.fig svg{display:block;width:100%;height:auto;max-width:620px;margin:0 auto}
+.fig .cap{text-align:center;font-size:13.5px;color:var(--ink2);margin-top:4px}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.ctrl input[type=range]{flex:1;min-width:180px;accent-color:var(--blue);height:28px}
+.readout{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:8px 0}
+.readout div{background:#fff;border:1.5px solid #dfe8f2;border-radius:10px;padding:6px 10px;font-size:14px;color:var(--ink2)}
+.readout div b{display:block;font-size:20px;color:var(--ink)}
+.pill{display:inline-block;border-radius:999px;padding:1px 12px;font-weight:700;font-size:14.5px}
+.pill.ok{background:#d7f2e1;color:#1c7444}.pill.no{background:#fde0d8;color:#b23a1f}.pill.mid{background:#fff1c2;color:#7a5800}
+/* buttons */
+.btn{font:inherit;font-size:15px;font-weight:700;border-radius:10px;border:2px solid var(--green);background:var(--green);color:#fff;padding:6px 16px;cursor:pointer;margin:4px 6px 4px 0}
+.btn.ghost{background:#fff;color:var(--green)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.blue{background:var(--blue);border-color:var(--blue)}
+.btn.ghostb{background:#fff;color:var(--blue);border-color:var(--blue)}
+/* steps */
+.steps .step{display:none;background:#fff;border:1.5px solid #c9e8d4;border-radius:12px;padding:10px 14px;margin:10px 0;animation:pop .25s ease}
+.steps .step.show{display:block}
+.steps .step .n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;align-items:center;justify-content:center;font-size:14px;margin-right:8px}
+.steps .step .t{font-weight:800}
+.steps .try{background:#fffbe8;border:1.5px dashed var(--yellow);border-radius:10px;padding:6px 12px;margin:8px 0;font-size:15px}
+.alg{font-family:"Times New Roman",var(--font);font-size:19px;margin:8px 0;overflow-x:auto}
+.alg .r{display:grid;grid-template-columns:minmax(0,max-content) 26px minmax(0,1fr);align-items:baseline;padding:2px 0}
+.alg .r>span:nth-child(2){text-align:center;color:var(--ink3)}
+mark{background:#ffe27a;border-radius:4px;padding:0 3px;color:inherit}
+mark.g{background:#c8f0d6} mark.b{background:#d4e3ff} mark.p{background:#e6d9fb}
+.stepwhy{background:var(--purple-bg);border-left:4px solid var(--purple);border-radius:8px;padding:6px 10px;margin-top:6px;font-size:15.5px}
+.stepwhy::before{content:"💡 為什麼：";font-weight:800;color:var(--purple)}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+/* mcq */
+.q{font-weight:700;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;font:inherit;font-size:16px;line-height:1.55;background:#fff;border:2px solid #bfe3df;border-radius:12px;padding:9px 12px;margin:8px 0;cursor:pointer;color:var(--ink);transition:transform .08s}
+.opt:hover{transform:translateX(3px);border-color:var(--teal)}
+.opt .l{display:inline-flex;width:26px;height:26px;border-radius:8px;background:var(--teal-bg);color:#0d6d68;font-weight:800;align-items:center;justify-content:center;margin-right:8px;font-size:14px}
+.opt.right{border-color:var(--green);background:#e5f7ec}
+.opt.right .l{background:var(--green);color:#fff}
+.opt.wrong{border-color:var(--red);background:#fdebe5}
+.opt.wrong .l{background:var(--red);color:#fff}
+.fb{display:none;border-radius:12px;padding:10px 12px;margin-top:6px;font-size:15.5px}
+.fb.ok{display:block;background:#e5f7ec;border:1.5px solid var(--green)}
+.fb.no{display:block;background:#fdebe5;border:1.5px solid var(--red)}
+/* grid helpers */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.card{background:#fff;border-radius:12px;padding:10px 12px;border:1.5px solid #e4ddcd}
+.card h4{margin:0 0 4px;font-size:16px}
+.emoji{font-size:26px;line-height:1}
+@media (max-width:640px){
+  body{font-size:16px}
+  .g2,.g3{grid-template-columns:1fr}
+  .uhead h2{font-size:19px}
+  .uhead .calc{display:none}
+  .cover h1{font-size:24px}
+  .fbig{font-size:22px}
+  .box{padding:30px 13px 14px}
+  .alg{font-size:17px}
+  .alg .r{display:block}
+  .alg .r>span:nth-child(2){display:inline;padding:0 6px}
+  .brand{display:none}
+  .fig{padding:4px}
+  .fig svg:not(.keep) text{font-size:20px}
+  .fig svg:not(.keep) text[font-size="13"]{font-size:18px}
+  .topbar .in{flex-wrap:nowrap;gap:6px;padding:8px 10px}
+  .topbar select{min-width:0;font-size:14px;padding:6px 6px}
+  .score{font-size:12.5px;padding:3px 8px}
+  .score .tot{display:none}
+  .langbtn button{font-size:12.5px;padding:4px 8px}
+}
+.foot{text-align:center;color:var(--ink3);font-size:13.5px;margin-top:40px}
+.nextu{display:block;text-align:right;font-size:14px;margin-top:-6px}
+.nextu a{color:var(--blue);text-decoration:none;font-weight:700}
+
+/* v2 additions */
+.stage{display:flex;align-items:center;gap:10px;margin:30px 0 4px;font-weight:800;font-size:18px;color:var(--ink)}
+.stage b{flex:none;display:inline-flex;width:34px;height:34px;border-radius:50%;color:#fff;align-items:center;justify-content:center;font-size:17px}
+.stage::after{content:"";flex:1;height:3px;border-radius:3px;background:currentColor;opacity:.18}
+.stage.st1{color:#c25a00}.stage.st1 b{background:#f08a24}
+.stage.st2{color:#6b3fb5}.stage.st2 b{background:var(--purple)}
+.stage.st3{color:#1f5fbf}.stage.st3 b{background:var(--blue)}
+.stage.st4{color:#b8402a}.stage.st4 b{background:var(--red)}
+.stage .en{font-size:13px}
+.story{background:#fff3e3;border-color:#f08a24} .story>.tab{background:#f08a24}
+.dict{display:grid;gap:8px;margin:6px 0}
+.dict>div{display:grid;grid-template-columns:1fr 34px 1fr;align-items:center;background:#fff;border:1.5px solid #e2d6f5;border-radius:12px;padding:7px 10px}
+.dict .plain{font-weight:700;color:#7a4b00}
+.dict .arr{text-align:center;color:var(--purple);font-weight:800;font-size:18px}
+.dict .term{color:#4b2a8a;font-weight:700}
+.dict .term small{display:block;color:var(--ink3);font-weight:400;font-size:13px}
+.trans{background:var(--purple-bg);border-color:var(--purple)} .trans>.tab{background:var(--purple)}
+.read{list-style:none;padding:0 !important;margin:8px 0}
+.read li{display:block;background:#fff;border-radius:10px;padding:6px 10px;margin:6px 0;border:1.5px solid #dfe8f2;font-size:15.5px}
+.read li i{display:inline-block;width:13px;height:13px;border-radius:4px;margin-right:8px;vertical-align:-1px}
+.read li .k{display:inline-block;font-weight:800;min-width:3.6em}
+.cheat .vars td{border-top:0;padding:0 10px;line-height:32px;font-size:15.5px}
+.cheat.jargon{background:var(--grey-bg);line-height:1.6}
+.cheat.jargon .vars td{line-height:1.5;padding:6px 10px;border-bottom:1px dotted #c9ced4}
+.cheat .vars td:first-child{font-size:15.5px;white-space:normal;width:42%}
+.vars{width:100%;border-collapse:collapse;margin:8px 0;background:#fff;border-radius:10px;overflow:hidden;font-size:15.5px}
+.vars td{padding:6px 10px;border-top:1px solid #f1e6bf;vertical-align:top}
+.vars td:first-child{font-family:"Times New Roman",serif;font-weight:700;font-size:18px;white-space:nowrap;width:1%}
+.coffee{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:15.5px;text-align:center}
+.coffee th{background:#6b4a2b;color:#fff;padding:7px 6px;font-size:14.5px}
+.coffee td{padding:7px 6px;border-top:1px solid #eadfce}
+.steps tr.step{display:none;animation:pop .25s ease}
+.steps tr.step.show{display:table-row}
+.coffee tr.best td{background:#e5f7ec;font-weight:800}
+.coffee tr.loss td{background:#fdebe5;color:#b23a1f}
+.msq{background:#e8f1ff;border-color:#3b5bdb} .msq>.tab{background:#3b5bdb}
+.msq .opt{cursor:pointer;display:flex;gap:10px;align-items:flex-start;border-color:#c5d3f5}
+.msq .opt input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:#3b5bdb}
+.msq .opt .ow{display:none;font-size:14.5px;margin-top:4px;color:var(--ink2)}
+.msq.checked .opt .ow{display:block}
+.msq .opt .mk{flex:none;font-weight:800;width:22px}
+.msq .opt.right .mk{color:var(--green)} .msq .opt.wrong .mk{color:var(--red)}
+.msq .opt.missed{border-color:#e0a100;background:#fff7d6}
+.msq .opt.missed .mk{color:#b07800}
+.btn.indigo{background:#3b5bdb;border-color:#3b5bdb}
+.case{background:#fffaf0;border-color:#8a5a2b} .case>.tab{background:#8a5a2b}
+.phrase{background:#f4f7ff;border:1.5px dashed #3b5bdb;border-radius:10px;padding:6px 12px;margin-top:6px;font-size:15px;font-family:Georgia,"Times New Roman",serif;color:#1f2f6b}
+.phrase::before{content:"✍️ Exam English: ";font-weight:800;font-family:var(--font);color:#3b5bdb}
+body.zh-only .phrase{display:block}
+.lookup td:first-child{font-weight:700;color:#7a4b00}
+.lookup td:last-child{color:#1f2f6b;font-size:14.5px}
+.pieces{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.pieces button{font:inherit;font-size:14.5px;font-weight:700;border-radius:999px;padding:4px 12px;cursor:pointer;border:2px solid;background:#fff}
+@media (max-width:640px){
+  .dict>div{grid-template-columns:1fr;text-align:left}
+  .dict .arr{text-align:left;transform:rotate(90deg);width:20px}
+  .coffee{font-size:13.5px}.coffee th{font-size:12.5px;padding:6px 3px}.coffee td{padding:6px 3px}
+  .stage{font-size:16px}
+  .box>.tab .en{display:none}
+  .lookup tr:first-child{display:none}
+  .lookup tr{display:block;border-top:1px solid #e4ddcd;padding:6px 0}
+  .lookup td{display:block;border:0 !important;padding:2px 10px}
+  .lookup td:nth-child(2)::before{content:"→ "}
+  .box>.tab{max-width:calc(100% - 20px);overflow:hidden;text-overflow:ellipsis}
+}
+
+/* ===== v8 additions ===== */
+body{font-size:17.5px;line-height:1.85}
+main{max-width:820px}
+.cover{background:linear-gradient(135deg,#2f6fd6,#16968f)}
+.cover .wip{display:inline-block;margin-top:10px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:2px 12px;font-size:14px}
+.uhead .badge small{font-size:11px}
+.mind{background:#fff8e6;border:2px solid #e8b53a;border-radius:16px;padding:16px 20px 12px;margin:6px 0 30px}
+.mind h3{margin:0 0 4px;font-size:17px;color:#8a5f00}
+.mind p{margin:8px 0}
+.sec{margin:44px 0 10px}
+.sec>h3{font-size:21px;line-height:1.5;margin:0 0 12px;padding:2px 0 2px 14px;border-left:6px solid var(--acc,#2e9e5b);color:#1f2a35}
+.sec>h3 .en{display:block;font-size:14px;font-weight:500}
+.sec p{margin:12px 0}
+.sec ul,.sec ol{padding-left:1.4em;margin:10px 0}
+.sec li{margin:6px 0}
+.chk{background:#eaf6ee;border-left:5px solid #2e9e5b;border-radius:10px;padding:9px 14px;margin:16px 0}
+.chk b:first-child{color:#1c7444}
+.pops{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 6px}
+.pop{font:inherit;font-size:15.5px;line-height:1.5;text-align:left;cursor:pointer;border-radius:12px;padding:8px 14px;border:2px solid;background:#fff;color:inherit;transition:transform .08s}
+.pop:hover{transform:translateY(-1px)}
+.pop .k{font-weight:800;margin-right:8px}
+.pop.case{background:#fff3e6;border-color:#e07b24;color:#7a3a00}
+.pop.case .k{color:#c55f0a}
+.pop.more{background:#e5f5f3;border-color:#16968f;color:#0b5450}
+.pop.more .k{color:#0d7a74}
+.method{background:#fffbe9;border:2px solid #e0b43a;border-radius:14px;padding:12px 18px;margin:16px 0}
+.method p{margin:6px 0}
+.method ol{margin:6px 0}
+.fm{text-align:center;font-family:"Times New Roman",var(--font);font-size:25px;font-weight:700;margin:14px 0 4px;overflow-x:auto}
+.fm .note{display:block;font-family:var(--font);font-size:13.5px;font-weight:700;color:#b23a1f}
+.legend{list-style:none;padding:0 !important;margin:6px auto 14px;max-width:560px;font-size:15.5px}
+.legend li{margin:3px 0}
+.legend li b{display:inline-block;min-width:3.4em;font-family:"Times New Roman",serif;font-size:17px}
+.mx{border-collapse:separate;border-spacing:0;margin:14px auto;font-size:15.5px;background:#fff;border:1.5px solid #d9d2c3;border-radius:12px;overflow:hidden}
+.mx th,.mx td{padding:9px 14px;text-align:center;border-bottom:1px solid #eee7d8;border-right:1px solid #eee7d8}
+.mx tr:last-child td,.mx tr:last-child th{border-bottom:0}
+.mx th{background:#f5f0e5;font-weight:700;font-size:14.5px}
+.mx td{font-family:"Times New Roman",var(--font);font-size:18px}
+.mx td.ne{background:#ffe9a8;font-weight:800}
+.cap{text-align:center;font-size:14px;color:var(--ink2);margin:-4px 0 12px}
+.tree{background:#fff;border:1.5px solid #dfe8f2;border-radius:12px;padding:6px;margin:14px 0}
+.tree svg{display:block;width:100%;max-width:470px;height:auto;margin:0 auto}
+.trap2{background:#fdeee9;border:2px solid #e0573a;border-radius:14px;padding:12px 18px;margin:16px 0}
+.trap2 h4{margin:2px 0 6px;color:#b23a1f;font-size:17px}
+.trap2 li{margin:7px 0}
+.sumt{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;font-size:15.5px;margin:12px 0}
+.sumt th{background:#e9e3d6;text-align:left;padding:7px 10px}
+.sumt td{padding:7px 10px;border-top:1px solid #eee7d8;vertical-align:top}
+/* course map */
+.map{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin:18px 0 8px}
+.map a{display:flex;flex-direction:column;justify-content:center;text-decoration:none;color:#fff;border-radius:12px;padding:10px 4px;text-align:center;font-size:13px;line-height:1.35;min-height:92px;position:relative}
+.map a b{font-size:14.5px;margin:2px 0}
+.map a small{opacity:.9;font-size:12px}
+.map a.done{box-shadow:0 0 0 3px #fff,0 0 0 5px #25303b}
+.ph1{background:#3a9bd9}.ph2{background:#e0573a}.ph3{background:#2e9e5b}.ph4{background:#6b4fcf}.ph5{background:#16968f}
+.phase-key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--ink2);margin:4px 0 14px}
+.phase-key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.toc{list-style:none;padding:0 !important;margin:10px 0}
+.toc li{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#fff;border:1.5px solid #e4ddcd;border-radius:10px;padding:8px 12px;margin:7px 0}
+.toc a{color:var(--ink);text-decoration:none;font-weight:700}
+.toc .st{font-size:13px;white-space:nowrap;border-radius:999px;padding:1px 10px;background:#eee9de;color:#6b7480}
+.toc .st.ok{background:#d7f2e1;color:#1c7444}
+.wipbox{background:#fff;border:2px dashed #c9c2b3;border-radius:14px;padding:14px 18px;color:var(--ink2)}
+/* modal */
+.mdl{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;background:rgba(28,24,16,.55);padding:22px}
+.mdl.open{display:flex}
+.mdl .panel{--mc:#e07b24;background:#fffdf8;border-radius:18px;max-width:680px;width:100%;max-height:88vh;display:flex;flex-direction:column;box-shadow:0 18px 50px rgba(0,0,0,.3);overflow:hidden;border-top:8px solid var(--mc);animation:pop .2s ease}
+.mdl.k-more .panel{--mc:#16968f}
+.mdl .phd{display:flex;align-items:flex-start;gap:12px;padding:14px 18px 10px;border-bottom:1px solid #eee5d3}
+.mdl .kind{display:block;font-size:13px;font-weight:800;color:var(--mc)}
+.mdl .ttl{margin:0;font-size:19px;line-height:1.45}
+.mdl .x{margin-left:auto;flex:none;width:42px;height:42px;font-size:26px;line-height:1;border:0;border-radius:12px;background:#f1eadc;color:#25303b;cursor:pointer}
+.mdl .x:hover{background:#e6dcc8}
+.mdl .pb{overflow-y:auto;padding:4px 22px 22px;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.mdl .pb h4{margin:20px 0 4px;font-size:16.5px;color:var(--mc)}
+.mdl .pb p{margin:9px 0}
+.mdl .pb ol,.mdl .pb ul{padding-left:1.35em;margin:8px 0}
+.mdl .pb li{margin:6px 0}
+.mdl .pb .fm{font-size:21px}
+.tm{display:inline-block;font-size:12.5px;font-weight:700;border:1.5px solid #8a95a0;color:#5b6773;border-radius:999px;padding:0 9px;margin-left:4px;vertical-align:1px}
+body.mdl-open{overflow:hidden}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .map{grid-template-columns:repeat(4,1fr)}
+  .map a{min-height:84px;font-size:12px}
+  .sec>h3{font-size:19px}
+  .fm{font-size:21px}
+  .mx th,.mx td{padding:7px 8px}
+  .mx td{font-size:16px}
+  .mx th{font-size:13px}
+  .mdl{padding:0;align-items:flex-end}
+  .mdl .panel{max-height:92vh;border-radius:18px 18px 0 0}
+  .mdl .pb{padding:2px 16px 26px}
+  .pop{width:100%}
+}
+
+/* glossary terms + inline definitions */
+dfn{font-style:normal}
+.term{color:#5b3cc4;border-bottom:2px dotted #8d7be3;cursor:pointer;border-radius:3px}
+.term:hover,.term:focus{background:#efeafd;outline:none}
+.mdl.k-term .panel{--mc:#6b4fcf}
+
+/* ===== SDM additions ===== */
+.cover{background:linear-gradient(135deg,#1f8a5b,#16968f 55%,#2f6fd6)}
+.cover .cta{display:inline-block;margin:12px 10px 0 0;background:#fff;color:#0b5450;font-weight:800;text-decoration:none;border-radius:999px;padding:7px 16px;font-size:15px;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+.cover .cta.ghost{background:rgba(255,255,255,.16);color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+.kd{background:#eaf6ee;border:2px solid #2e9e5b;border-radius:14px;padding:12px 18px;margin:16px 0}
+.kd h4{margin:2px 0 6px;color:#1c7444;font-size:17px}
+.kd li{margin:7px 0}
+.q{font-family:var(--font);font-style:italic;background:#fffdf8;border-left:5px solid #c9a23a;border-radius:8px;padding:8px 14px;margin:12px 0;font-size:16.5px;line-height:1.65}
+.q .src,.src{display:block;font-family:var(--font);font-size:12.5px;color:#8a95a0;margin-top:4px}
+.ladder{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.ladder>div{background:#fff;border:2px solid #d9d2c3;border-radius:14px;padding:10px 14px;font-size:15.5px}
+.ladder>div b{display:block;font-size:16px;margin-bottom:2px}
+.ladder .a1{border-color:#e0573a}.ladder .a2{border-color:#16968f}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px;margin:14px 0}
+.flow span{flex:1 1 90px;background:#fff;border:2px solid var(--acc,#16968f);border-radius:12px;padding:8px 8px;text-align:center;font-size:14.5px;line-height:1.4}
+.flow span b{display:block;font-size:15.5px}
+.flow i{align-self:center;font-style:normal;color:#8a95a0;font-weight:800}
+.chkl{list-style:none;padding:0 !important}
+.chkl li{background:#fff;border:1.5px solid #e4ddcd;border-radius:10px;padding:8px 12px 8px 40px;margin:8px 0;position:relative;cursor:pointer}
+.chkl li:before{content:"";position:absolute;left:12px;top:12px;width:18px;height:18px;border:2px solid #2e9e5b;border-radius:5px;background:#fff}
+.chkl li.done{opacity:.6}
+.chkl li.done:before{background:#2e9e5b;box-shadow:inset 0 0 0 3px #fff}
+@media (max-width:640px){.ladder{grid-template-columns:1fr}.flow i{display:none}.flow span{flex:1 1 40%}}
+.hook{background:linear-gradient(135deg,#fff3e6,#fffaf0);border:2px dashed #e07b24;border-radius:16px;padding:12px 18px;margin:0 0 26px;font-size:16.5px}
+.hook b:first-child{color:#c55f0a;margin-right:6px}
+.fun{background:#f3effe;border-left:5px solid #8d7be3;border-radius:10px;padding:7px 14px;margin:10px 0;font-size:16px}
+.fun:before{content:"白話翻譯 ";font-weight:800;color:#5b3cc4}
+.mn{background:#e9f7f0;border-left:5px solid #2e9e5b;border-radius:10px;padding:7px 14px;margin:10px 0;font-size:16px}
+.mn:before{content:"記憶法 ";font-weight:800;color:#1c7444}
+.drill{display:block;text-align:center;margin:22px 0 6px;background:linear-gradient(135deg,#16968f,#2f6fd6);color:#fff !important;text-decoration:none;font-weight:800;border-radius:14px;padding:12px 16px;font-size:16.5px;box-shadow:0 4px 12px rgba(22,150,143,.25)}
+.drill small{display:block;font-weight:500;opacity:.9;font-size:13.5px}
+
+</style>
+</head>
+<body>
+<div class="topbar" data-noaudit><div class="in">
+  <div class="brand">SDM <b>考前讀本</b></div>
+  <select id="nav" aria-label="單元選單"></select>
+  <div class="langbtn"><button id="lb-both" class="on">中＋EN</button><button id="lb-zh">中</button></div>
+</div><div class="prog"><i id="prog"></i></div></div>
+<main>
+<div class="cover" data-noaudit>
+  <h1>SDM 考前讀本 <span class="en">Sustainable Development &amp; Managerial Challenges</span></h1>
+  <p>Prof. Hervé Bourdais · Final Quizz：<b>2026/12/15（二）09:15–10:15</b>（巴黎時間）</p>
+  <p>只收考試會考的概念：定義、框架、兩兩比較。主文很短，虛線字和按鈕點開才看細節。</p>
+  <a class="cta" href="https://finnli0410.github.io/sdm-quiz-drill/" target="_blank" rel="noopener">▶ 直接去刷 88 題互動題庫</a><a class="cta ghost" href="#mix">別搞混總表</a><a class="cta ghost" href="#check">考前 10 分鐘清單</a>
+  
+</div>
+<section class="unit" id="u0" data-title="單元 0｜考試規則與作答策略">
+<div class="uhead" data-noaudit style="background:linear-gradient(135deg,#2f6fd6,#16968f)"><div class="badge" style="color:#2f6fd6"><small>單元</small><b>0</b></div><h2>考試規則與作答策略 <span class="en">Exam rules · scoring · strategy</span></h2></div>
+<div class="mind"><h3>讀這一單元的心態</h3>
+<p>這門課的考試不考數字，考「概念有沒有分清楚」。每題的選項常常是兩個很像的定義擺在一起，你要能說出哪個字不對。</p>
+<p>所以讀法是：記英文關鍵字、記方向（誰影響誰）、記誰提出的。下面每個單元最後都有「考點」和「陷阱」，時間不夠就只看那兩塊。</p></div>
+
+<div class="hook"><b>先講個故事</b>60 題、60 分鐘：平均<b>一分鐘一題</b>，而且每題可能有好幾個對的。這不是考你背了多少頁，是考你能不能一眼看出「這個定義被偷換了一個字」。</div>
+<div class="sec" style="--acc:#2f6fd6"><h3>考試長什麼樣子？</h3>
+<p>60 題選擇題 (<dfn>MCQ</dfn>，Multiple Choice Questionnaire)，<b>每題可能不只一個正確答案</b>。1 小時、閉書 (<dfn>closed book</dfn>，不能帶任何資料)、一定要到教室，在 <span class="term" data-term="moodle" tabindex="0" role="button">Moodle</span> 上作答，並用 <span class="term" data-term="seb" tabindex="0" role="button">Safe Exam Browser</span> 鎖住電腦。題目可以前後自由跳 (<dfn>navigation: free</dfn>)。佔總成績 60%，個人成績。</p>
+<p>範圍（Course instructions p.27）一句話：<b>考概念和定義，不考細節數字；題目只出自投影片和指定讀物</b>。</p>
+<p>白話：考的是<b>概念工具箱</b> (<dfn>conceptual toolbox</dfn>，分析時用的定義和框架)。</p>
+<p class="fun">考的是「找碴」：兩個長得很像的定義，誰被換了一個字。不考「Omnibus 的門檻是幾億歐元」這種數字。</p>
+<div class="pops"><button class="pop more" data-pop="m0-scope"><span class="k">看原文</span>考試範圍的英文原句 ▸</button><button class="pop more" data-pop="m0-readings"><span class="k">看詳細說明</span>七份指定讀物是哪些？ ▸</button><button class="pop more" data-pop="m0-skip"><span class="k">看詳細說明</span>哪些內容可以放心跳過？ ▸</button><button class="pop more" data-pop="m0-decks"><span class="k">看詳細說明</span>投影片檔名和內容錯開一格 ▸</button></div>
+<template id="m0-scope" data-kind="more" data-title="考試範圍原文（Course instructions p.27）"><p class="q">“The objective of the quizz is to focus on the conceptual toolbox used for analysis. Questions will therefore not be on detailed facts and figures, but rather on the concepts seen in class (definitions) and in the readings. Questions will be on the course slides and the readings.”<span class="src">Course instructions p.27；形式 p.29、p.31；比重 p.18</span></p><p>中文：quiz 的目的是考分析用的「概念工具箱」。所以題目不會考細節事實和數字，而是課堂上的概念（定義）和讀物裡的概念。題目只出自課程投影片和讀物。</p><p class="src">形式 p.29、p.31；比重 p.18</p></template>
+<template id="m0-readings" data-kind="more" data-title="七份指定讀物（Course instructions p.28）">
+<ol>
+<li><b>Brundtland (1987)</b>, <i>Our Common Future</i>，“From one earth to one world” 第 1–46 段 → 單元 1</li>
+<li><b>OECD Guidelines (2023)</b> 三章：Ch. II General Policies → 單元 2；Ch. VI Environment → 單元 6；Ch. IV Human Rights → 單元 7</li>
+<li><b>Yunus et al. (2010)</b>, <i>Building Social Business</i>，Introduction → 單元 4</li>
+<li><b>San Pedro &amp; Ballesteros (2021)</b>, <i>Proposals for social impact measurement and management</i> → 單元 7</li>
+<li><b>Freeman (1984)</b>, <i>Strategic Management: A Stakeholder Approach</i>，第 3 章 → 單元 5</li>
+<li><b>Handy (2002)</b>, “What’s a business for?”, <i>Harvard Business Review</i> → 單元 8</li>
+</ol>
+<p>投影片上列在第 8 堂讀物裡的 Rawls《A Theory of Justice》<b>不在</b> quiz 讀物清單裡，所以這份讀本不收。</p>
+</template>
+<template id="m0-skip" data-kind="more" data-title="可以放心跳過的內容">
+<h4>老師在投影片上標了「N/A for the QUIZZ」</h4>
+<ul>
+<li>第 1 份投影片：s.3–8、10–15（GDP、貧窮、Gini、最不發達國家、營養不良圖表）、20、27（永續發展時間軸）、33、54（ISO 認證與標章）；s.58 podcasts。</li>
+<li>第 2 份：s.5–6、12–16（ESRS 主題表）、19–22（ESRS 2 揭露清單、資料來源）、24–25（Michelin 報告頁）、30（SBM 定義頁）。</li>
+<li>第 5 份：s.8–9（severity 嚴重度）、11（財務影響清單）、13–14、16。</li>
+<li>第 6 份：s.4–6、8、13（Impacts on what?）、16–17（Total 案例）。</li>
+</ul>
+<h4>不是概念，是做報告的工具</h4>
+<p>K-Lab 資料庫與搜尋方法、AI 與引用教學、爭議研究方法、各公司的年報 (<dfn>URD</dfn>，Universal Registration Document) 與辯論個案、每堂最後的 critical review 問題清單。爭議工作坊只保留「controversy 的定義」（單元 5）。</p>
+</template>
+<template id="m0-decks" data-kind="more" data-title="投影片檔名 ≠ 內容">
+<p>每份投影片檔＝「那一堂的辯論題」＋「下一堂的講課」，所以內容錯開一格。讀本裡寫的 S1–S7 指的是檔名的數字：</p>
+<table class="sumt"><tr><th>檔名</th><th>真正的講課內容</th></tr>
+<tr><td>S1 Global challenges…</td><td>全球挑戰、永續發展、SDGs、CSR、三大框架</td></tr>
+<tr><td>S2 CSRD reports analysis</td><td>Green Deal、CSRD、ESRS、SBM-1 商業概念</td></tr>
+<tr><td>S3c Workshop on controversies</td><td>controversy 的定義</td></tr>
+<tr><td>S4 Strategy and business model</td><td>Stakeholders（ESRS＋Freeman）</td></tr>
+<tr><td>S5 Stakeholders</td><td>IRO、雙重重大性、OECD 環境、logic model</td></tr>
+<tr><td>S6 Environmental IRO</td><td>社會影響、Theory of Change、OECD 人權</td></tr>
+<tr><td>S7 Social IRO</td><td>治理 Governance</td></tr></table>
+</template>
+</div>
+
+<div class="sec" style="--acc:#2f6fd6"><h3>答錯會不會倒扣？</h3>
+<p>兩個說法同時存在，<b>都不能當成唯一規則</b>：</p>
+<div class="ladder"><div class="a1"><b>書面：會扣分</b>Course instructions p.30：每個正確選項＝ +100% ÷ 正確選項數；每個錯誤選項＝ −100 ÷ 總選項數。沒選齊或選錯都會被扣。</div>
+<div class="a2"><b>口頭：不扣分</b>你記得老師 12/7 在課堂上說不會有扣分機制。但到目前為止沒有任何書面公告取消 p.30。</div></div>
+<p>做法：週二早上進 Moodle 時看考卷說明怎麼寫，以那個為準。沒寫清楚就照書面規則保守作答：有把握才勾。</p>
+<div class="pops"><button class="pop more" data-pop="m0-score"><span class="k">看詳細說明</span>扣分規則算一次給你看 ▸</button></div>
+<template id="m0-score" data-kind="more" data-title="p.30 的計分怎麼算">
+<p>假設一題 5 個選項，其中 2 個對、3 個錯。</p>
+<ul><li>每勾一個<b>對</b>的：+100% ÷ 2 = <b>+50%</b></li>
+<li>每勾一個<b>錯</b>的：−100 ÷ 5 = <b>−20%</b></li></ul>
+<p>勾 2 對 0 錯 → 100%。勾 1 對 0 錯 → 50%。勾 2 對 1 錯 → 80%。勾 1 對 1 錯 → 30%。</p>
+<p>所以在書面規則下，<b>多勾一個沒把握的選項，期望值要看你猜對的機率</b>：錯的扣分比對的加分小，但一直亂勾會累積。真的五五波時，勾不勾都說得通；完全沒概念就別勾。如果最後確認是不扣分，那就該勾的都勾。</p>
+<p class="src">來源：Course instructions p.30（含原文例子：2 對 3 錯，每個錯的 −20%）。</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#e0573a"><h3>考試會怎麼考？作答心法</h3>
+<div class="kd"><h4>考點</h4><ul>
+<li>每個選項<b>獨立判斷</b>對或錯，找到一個對的不要停。</li>
+<li>定義題最多：英文原文換掉一兩個字讓你挑錯。記關鍵字，例如 Brundtland 的 <i>needs</i> 和 <i>future generations</i>。</li>
+<li>人名、年份、框架配對：Friedman 1970、Freeman 1984、Jensen &amp; Meckling 1976、Porter &amp; Kramer 2011、Handy 2002、Yunus 2010、Brundtland 1987、UNGP 2011、Global Compact 1999、OECD Guidelines 2023。</li>
+</ul></div>
+<div class="trap2"><h4>常見陷阱</h4><ul>
+<li><b>方向對調</b>：把 impact materiality 說成「對公司財務的影響」（其實是公司對人與環境）。</li>
+<li><b>法律效力搞錯</b>：OECD Guidelines 是 non legally binding；法國 devoir de vigilance 才是法律義務。</li>
+<li><b>絕對詞</b>：all、only、always、never、must 出現時多看一眼。</li>
+</ul></div>
+<a class="drill" href="https://finnli0410.github.io/sdm-quiz-drill/" target="_blank" rel="noopener">▶ 互動題庫（88 題，8 章）<small>每讀完一個單元，就去刷對應那一章</small></a>
+<p>單元目錄：</p>
+<ul class="toc" data-noaudit><li><a href="#u0">單元 0｜考試規則與作答策略</a><span class="st ok">完成</span></li><li><a href="#c1">單元 1｜永續發展與 Brundtland</a><span class="st ok">完成</span></li><li><a href="#c2">單元 2｜CSR 與三大國際框架</a><span class="st ok">完成</span></li><li><a href="#c3">單元 3｜Green Deal、CSRD、ESRS</a><span class="st ok">完成</span></li><li><a href="#c4">單元 4｜SBM-1 商業概念</a><span class="st ok">完成</span></li><li><a href="#c5">單元 5｜利害關係人 Stakeholders</a><span class="st ok">完成</span></li><li><a href="#c6">單元 6｜IRO、雙重重大性、環境</a><span class="st ok">完成</span></li><li><a href="#c7">單元 7｜社會影響與人權</a><span class="st ok">完成</span></li><li><a href="#c8">單元 8｜治理 Governance</a><span class="st ok">完成</span></li><li><a href="#mix">別搞混：高頻混淆總表</a><span class="st ok">完成</span></li><li><a href="#check">考前 10 分鐘清單</a><span class="st ok">完成</span></li></ul>
+</div>
+</section>
+<section class="unit" id="c1" data-title="單元 1｜永續發展與 Brundtland">
+<div class="uhead" data-noaudit style="background:linear-gradient(135deg,#1f8a5b,#4fb37f)"><div class="badge" style="color:#1f8a5b"><small>單元</small><b>1</b></div><h2>永續發展與 Brundtland <span class="en">Sustainable development · global challenges · SDGs</span></h2></div>
+<div class="mind"><h3>讀這一單元的心態</h3>
+<p>整門課的起點是一個問題：世界一邊變富，一邊有很多人還很窮，地球又快撐不住，那「發展」要怎麼繼續？Brundtland 報告的答案就是永續發展。</p>
+<p>讀的時候抓三件事：定義的原文、它其實<b>支持成長</b>（但要公平）、它是一個政治過程而不是一個終點。</p></div>
+
+<div class="hook"><b>先講個故事</b>Brundtland 報告裡有一句很狠的話：我們在跟後代<b>借</b>環境資本，而且「沒打算還」。更慘的是，後代 <i>“do not vote”</i>，沒辦法投票反對。整個永續發展的概念，就是從這筆「欠下一代的帳」開始的。<span class="src">Brundtland ¶25</span></div>
+<div class="sec" style="--acc:#1f8a5b"><h3>為什麼「照有錢國家的路走」行不通？</h3>
+<p>已開發國家的發展模式 (<dfn>development models</dfn>) <b>無法複製到所有國家</b>，原因有四個：天然資源不夠 (<i>lack of natural resources</i>)、污染 (<i>pollution</i>)、自然被破壞 (<i>destruction of nature</i>)、氣候衝擊 (<i>climate impacts</i>)。<span class="src">S1 s.18</span></p>
+<p>氣候這塊，課堂引用 <span class="term" data-term="ipcc" tabindex="0" role="button">IPCC</span> 報告：升溫到 1.5°C 會讓多種氣候災害「無可避免地增加」，對生態系和人都帶來風險；很大比例的物種容易受氣候變遷影響。<span class="src">S1 s.21</span></p>
+</div>
+
+<div class="sec" style="--acc:#1f8a5b"><h3>永續發展到底是什麼？</h3>
+<p>1987 年聯合國的 <span class="term" data-term="brundtland" tabindex="0" role="button">Brundtland 報告</span>《<i>Our Common Future</i>》給了今天最常用的定義，考試一定要一字不漏認得出來：</p>
+<p class="q">Sustainable development is development that “meets the needs of the present without compromising the ability of future generations to meet their own needs.”<span class="src">Brundtland ¶27；S1 s.28；OECD Guidelines Ch. II 也引用同一定義</span></p>
+<p class="fun">別把下一代的錢先花光：今天吃飽，但別把明天的冰箱也搬空。</p>
+<p>兩個關鍵字：<b>needs</b>（需求，尤其是窮人的基本需求）和 <b>future generations</b>（後代，也就是世代之間的公平）。報告自己的比喻：我們在跟後代「借」環境資本 (<i>“We borrow environmental capital from future generations”</i>)，而後代沒有投票權 (<i>they “do not vote”</i>)，所以很容易被犧牲。<span class="src">¶25</span></p>
+<p>投影片把它整理成「a political vision and project」，定義之外還有四根柱子：</p>
+<table class="sumt"><tr><th>柱子</th><th>白話</th></tr>
+<tr><td><b>Limits</b></td><td>極限不是絕對的，是現在的技術、社會組織，加上生物圈「吸收」人類活動影響的能力，所設下的限制。</td></tr>
+<tr><td><b>Basic needs of all</b></td><td>人人的基本需求都要滿足，也都要有追求更好生活的機會。</td></tr>
+<tr><td><b>Growth + fair share</b></td><td>窮國需要新一波經濟成長，而且窮人要分得到維持成長所需的資源。</td></tr>
+<tr><td><b>Affluent life-styles</b></td><td>比較富裕的人，生活方式要在地球的生態承受範圍內 (<i>within the planet's ecological means</i>)。</td></tr></table>
+<p class="src">S1 s.28；Brundtland ¶27–29</p>
+<p class="mn">N-F-L-P：<b>N</b>eeds（尤其窮人）、<b>F</b>uture generations、<b>L</b>imits（技術、社會組織、生物圈）、<b>P</b>rocess of change（靠 political will）。</p>
+<div class="pops"><button class="pop more" data-pop="m1-limits"><span class="k">看詳細說明</span>「被吸收能力限制住」是什麼意思？ ▸</button><button class="pop more" data-pop="m1-quotes"><span class="k">看詳細說明</span>Brundtland 讀物裡其他會考的句子 ▸</button></div>
+<template id="m1-limits" data-kind="more" data-title="Limits：為什麼「不是絕對的極限」？">
+<p>原文（¶27）：<i>“The concept of sustainable development does imply limits — not absolute limits but limitations imposed by the present state of technology and social organization on environmental resources and by the ability of the biosphere to absorb the effects of human activities.”</i></p>
+<h4>拆成三塊</h4>
+<ol><li><b>技術 (technology)</b>：同樣的資源，技術越好能做出越多。技術進步，限制就往外推。</li>
+<li><b>社會組織 (social organization)</b>：法律、經濟規則、資源怎麼分。組織得更好，限制也往外推。</li>
+<li><b>生物圈的吸收能力 (biosphere 生物圈，地球上所有生命和它們的環境)</b>：把森林、海洋、土壤想成一塊海綿，能吸掉、分解一定量的廢棄物和排放。超過了，海綿就滿出來：氣候變遷、河川污染、土地退化。</li></ol>
+<h4>考試怎麼用</h4>
+<p>前兩塊是人能改善的，所以報告說極限「不是絕對的」；報告接著說技術和社會組織可以被管理和改善，為新一波成長鋪路。陷阱選項會寫「Brundtland 主張成長有絕對、固定的極限」或「主張零成長」，都是錯的。</p>
+</template>
+<template id="m1-quotes" data-kind="more" data-title="Brundtland 第 1–46 段：高頻句">
+<ul>
+<li>貧窮是全球環境問題的 <i>“a major cause and effect”</i>：既是因也是果。（¶8）</li>
+<li>永續發展是 <i>“a goal not just for the ‘developing’ nations, but for industrial ones as well”</i>。（¶10）</li>
+<li>環境危機、發展危機、能源危機 <i>“are not separate crises… They are all one.”</i>（¶11）</li>
+<li>生態和經濟越來越交織成 <i>“a seamless net of causes and effects”</i>。（¶15）</li>
+<li>不平等是地球的 <i>main “environmental” problem</i>，也是 <i>main “development” problem</i>。（¶17）</li>
+<li>永續發展 <i>“is not a fixed state of harmony, but rather a process of change”</i>，最後 <i>“must rest on political will”</i>。（¶30）</li>
+<li><b>「靠政治意志」實際上是什麼意思？</b>¶30 說永續發展是一個改變的過程：資源怎麼開採、錢投到哪裡、技術往哪個方向發展、制度怎麼改，都要同時顧到現在和未來的需求；而且 <i>“Painful choices have to be made”</i>（必須做痛苦的取捨）。所以它不會自己發生，要有權力的人（政府、決策者）願意做取捨。例如：假設一個政府為了保護水源，限制某個賺錢產業抽地下水，就是在用政治意志付代價。</li>
+<li>機構的缺口 (<i>institutional gaps</i>)：負責環境和負責經濟的機構各管各的、權限太窄；生態要和經濟、貿易、能源、農業放在同一個議程一起考慮。（¶31–32、38）</li>
+<li>報告不唱衰：它要 <i>“a new era of economic growth”</i>，建立在 <i>“policies that sustain and expand the environmental resource base”</i> 上。（¶3）</li>
+</ul>
+</template>
+</div>
+
+<div class="sec" style="--acc:#1f8a5b"><h3>SDGs 是什麼？</h3>
+<p>永續發展目標 (<dfn>SDGs</dfn>，Sustainable Development Goals，聯合國 2015 年訂的 17 個 2030 年目標) 在課堂上的定義是：</p>
+<p class="q">“A call from the international community for a partnership between governments, the private sector and civil society.”<span class="src">S1 s.26</span></p>
+<p class="fun">SDGs 不是政府自己的作業，是政府、企業、NGO 的「三人分組報告」。</p>
+<p>重點是<b>三方合作</b>：政府、私部門（企業）、公民社會 (<dfn>civil society</dfn>，NGO、社團等非政府、非營利的團體)。例子 Goal 1：<i>“End poverty in all its forms everywhere by 2030.”</i> 課堂總結：SDGs 是對全球挑戰的回應，但 2023 年的進度報告令人擔憂 (<i>a concerning picture</i>)。<span class="src">S1 s.30、36</span></p>
+</div>
+
+<div class="sec" style="--acc:#e0573a"><h3>考試會怎麼考？</h3>
+<div class="kd"><h4>考點</h4><ul>
+<li>Brundtland 定義原文：<i>needs of the present</i> ／ <i>without compromising</i> ／ <i>ability of future generations</i>。</li>
+<li>四根柱子：limits（技術、社會組織、生物圈吸收能力）、basic needs of all、growth + fair share、affluent life-styles。</li>
+<li>SD 是 process of change、靠 political will；對已開發國家也是目標。</li>
+<li>發展模式無法複製的四個原因；SDGs ＝ governments ＋ private sector ＋ civil society 的 partnership。</li>
+</ul></div>
+<div class="trap2"><h4>常見陷阱</h4><ul>
+<li>「SD 是一種固定的和諧狀態」→ 錯，是 process of change。</li>
+<li>「Brundtland 反對經濟成長」→ 錯，要新一波成長，但窮人要分得到。</li>
+<li>「極限是絕對的」→ 錯，not absolute limits。</li>
+<li>「SD 只是開發中國家的目標」→ 錯，industrial nations 也是。</li>
+<li>SDGs 不是「只靠政府」，是三方 partnership。</li>
+</ul></div>
+</div>
+<a class="drill" href="https://finnli0410.github.io/sdm-quiz-drill/" target="_blank" rel="noopener">▶ 讀完去刷題：題庫第 1 章 SD &amp; Brundtland<small>打開題庫後點第 1 章（題庫沒有直接跳章的連結）</small></a>
+</section>
+<section class="unit" id="c2" data-title="單元 2｜CSR 與三大國際框架">
+<div class="uhead" data-noaudit style="background:linear-gradient(135deg,#3a7bd5,#62a0e8)"><div class="badge" style="color:#3a7bd5"><small>單元</small><b>2</b></div><h2>CSR 與三大國際框架 <span class="en">CSR · UN Global Compact · UNGP · OECD Guidelines</span></h2></div>
+<div class="mind"><h3>讀這一單元的心態</h3>
+<p>永續發展是國家層級的目標；這一單元把它落到企業身上：公司「該負什麼責任」？先有 CSR 的定義，再有三份國際文件告訴企業要做到哪裡。</p>
+<p>三份文件長得很像，考試最愛混著出。記住每份的年份、口號、法律效力、適用對象，就分得開。</p></div>
+
+<div class="hook"><b>先講個故事</b>你最愛的品牌，某個供應商被爆用童工。品牌說「又不是我們工廠」，這樣說得過去嗎？2011 年的 UNGP 就是在回答這一題：說不過去，但責任的大小，要看你跟那件事的關係。<span class="src">S1 UNGP 頁</span></div>
+<div class="sec" style="--acc:#3a7bd5"><h3>CSR 的定義是什麼？</h3>
+<p>企業社會責任 (<dfn>CSR</dfn>，Corporate Social Responsibility)，課堂用的是史丹佛哲學百科 (<i>Stanford Encyclopedia of Philosophy</i>) 的定義：</p>
+<p>定義的重點（S1 s.38）：<i>not legally required</i>（法律沒要求）＋ <i>intended to benefit parties other than the corporation</i>（目的是讓公司以外的人受益）。</p>
+<div class="pops"><button class="pop more" data-pop="m2-csr"><span class="k">看原文</span>CSR 定義完整英文 ▸</button></div>
+<template id="m2-csr" data-kind="more" data-title="CSR 定義原文（S1 s.38）"><p class="q">CSR is “typically understood as actions by businesses that are: not legally required, and intended to benefit parties other than the corporation (where benefits to the corporation are understood in terms of return on equity, return on assets, or some other measure of financial performance).”<span class="src">S1 s.38</span></p><p>中文：CSR 一般被理解為企業的行為，而且同時符合兩點：① 不是法律要求的；② 目的是讓公司以外的人受益。這裡「對公司的好處」指的是股東權益報酬率、資產報酬率或其他財務績效指標。</p></template>
+<p>兩個條件<b>缺一不可</b>：① 法律沒要求；② 受益的是別人，不是為了公司的財務績效，例如股東權益報酬率 (<dfn>return on equity</dfn>) 或資產報酬率 (<dfn>return on assets</dfn>)。所以「遵守排放法規」不算 CSR，因為那是法律要求。</p>
+<p class="fun">CSR ＝ 法律沒逼你、而且不是為了自己荷包的好事。交稅不算 CSR，那是本分。</p>
+</div>
+
+<div class="sec" style="--acc:#3a7bd5"><h3>三份國際文件各說了什麼？</h3>
+<p><b>① UN Global Compact（聯合國全球盟約，Davos 1999）</b>：課堂稱它是「第一次在國際上正式承認企業責任原則」(<i>first international formal recognition of the principle of responsibility</i>)。它呼籲企業把策略和營運對齊四個領域的 10 條原則，並採取行動推進更大的社會目標（例如 SDGs），強調合作和創新。<span class="src">S1 s.43–44</span></p>
+<table class="sumt"><tr><th>領域</th><th>原則</th></tr>
+<tr><td>Human rights</td><td>1 支持並尊重人權；2 不共謀人權侵害 (<i>not complicit</i>)</td></tr>
+<tr><td>Labour</td><td>3 結社自由與集體協商；4 消除強迫勞動；5 廢除童工；6 消除就業歧視</td></tr>
+<tr><td>Environment</td><td>7 <b>預防原則</b> (<i>precautionary approach</i>)；8 推動更大的環境責任；9 推廣環保技術</td></tr>
+<tr><td>Anti-corruption</td><td>10 反對一切形式的貪腐，包括勒索 (<i>extortion</i>) 和賄賂 (<i>bribery</i>)</td></tr></table>
+<p><b>② UNGP（聯合國企業與人權指導原則，2011）</b>：口號 <b>“Respect, Protect, Remedy”</b>，預防、處理、補救企業營運中的人權侵害。它要求企業：</p>
+<ul><li>(a) <i>avoid causing or contributing</i>：自己的活動不要造成或促成人權負面影響，發生了要處理；</li>
+<li>(b) <i>seek to prevent or mitigate</i>：透過商業關係和自己的營運、產品、服務<b>直接相連</b> (<i>directly linked</i>) 的影響，就算自己沒促成，也要設法預防或減緩。</li></ul>
+<p>依據國際人權憲章 (<span class="term" data-term="bill-hr" tabindex="0" role="button">International Bill of Human Rights</span>) 和 <span class="term" data-term="ilo" tabindex="0" role="button">ILO</span> 的工作基本原則與權利宣言；<b>同時適用於國家和企業</b>。<span class="src">S1 UNGP 頁（s.44 之後）</span></p>
+<p><b>③ OECD Guidelines（OECD 多國企業負責任商業行為準則，2023）</b>：國際標準，但 <b>non legally binding</b>（沒有法律拘束力）。講的是企業和投資人該怎麼處理自己對人、地球、社會的影響，適用於<b>企業和投資人</b>，涵蓋人權、勞工權利、環境、賄賂、消費者權益、資訊揭露、科技、競爭、稅務。獨特的執行機制是國家聯絡點 (<span class="term" data-term="ncp" tabindex="0" role="button">NCPs</span>)。<span class="src">S1 s.47</span></p>
+<p class="fun">三兄弟：Global Compact 是「入會宣誓 10 條」；UNGP 是「人權三字經 Respect, Protect, Remedy」；OECD 是「最完整的行為手冊，但沒有警察，只有投訴窗口（NCP）」。</p>
+<p class="mn">GC 10 原則：<b>2-4-3-1</b>（人權 2 條、勞工 4 條、環境 3 條、反貪腐 1 條）。</p>
+<div class="pops"><button class="pop more" data-pop="m2-oecd6"><span class="k">看詳細說明</span>OECD 第二章 General Policies：課堂的六類 ▸</button></div>
+<template id="m2-oecd6" data-kind="more" data-title="OECD Ch. II General Policies：六類（S1 s.48–52）">
+<p>第二章是 OECD 準則裡第一個對企業提出具體建議的章節，為後面各章定調。投影片把 A.1–16 和 B.1 分成六類：</p>
+<ol>
+<li><b>Contribute to sustainable development</b>：促進經濟、環境、社會進步以達成永續發展（A.1）；與社會建立信任 (<i>confidence and mutual trust</i>)（A.7）；在地能力建設 (<i>local capacity building</i>)（A.3）；人力資本養成 (<i>human capital formation</i>，創造工作和訓練機會)（A.4）。</li>
+<li><b>Respect human and labour rights</b>：尊重受影響者的國際公認人權（A.2）；讓員工了解並遵守公司政策（A.8）；不報復善意舉報的員工或工會代表（A.9）；防止對調查或提出疑慮的人進行報復 (<i>reprisals</i>)，包括商業夥伴的報復（A.10）。</li>
+<li><b>Respect public authorities</b>：遊說 (<i>lobbying</i>) 要透明、正直，不尋求法規外的豁免（A.5）；不不當介入政治活動（A.16）。</li>
+<li><b>Good corporate governance</b>：支持並實踐良好公司治理原則，包括整個集團（A.6）。</li>
+<li><b>Manage impacts</b>：做以風險為基礎的盡職調查 (<i>risk-based due diligence</i>)：<b>identify, prevent, mitigate</b> 實際與潛在的負面影響，並 <b>account for</b>（交代）怎麼處理（A.11）；責任分級見下一節（A.12–13）。</li>
+<li><b>Stakeholders management</b>：鼓勵商業夥伴也遵守（A.14）；做盡職調查時和利害關係人有意義地溝通 (<i>engage meaningfully</i>)（A.15）；鼓勵參與多方利害關係人倡議和社會對話（B.1）。</li>
+</ol>
+<h4>這些大話，實際上是什麼意思？</h4>
+<ul>
+<li><b>Contribute to SD／local capacity building／human capital formation</b>：誰：在當地營運的企業。做什麼：在當地創造工作、訓練員工、和當地社區與企業合作（A.3、A.4）。例如：假設一家公司到某國設廠，只從國外派人、不僱也不訓練當地人，就違背了這一條的精神。</li>
+<li><b>Respect public authorities／transparency in lobbying</b>：企業可以遊說，但要公開透明；不能去要求法規裡沒有的豁免（A.5），也不能不當介入政治（A.16）。假設：公司私下要求政府「讓我們工廠不用遵守排放標準」，就是 A.5 禁止的事。</li>
+<li><b>Risk-based due diligence</b>：誰：企業。做什麼：先找出自己哪裡最可能傷到人或環境，從最嚴重、最可能的地方優先處理，並公開交代怎麼處理（A.11）。例如：一家服飾品牌先查高風險地區的代工廠，而不是平均抽查所有辦公室。</li>
+<li><b>Engage meaningfully with stakeholders</b>：誰：企業對可能被它影響的人（或他們的合法代表）。做什麼：做盡職調查時真的去聽他們的意見，而且讓意見有機會被納入決定（A.15）。假設：工廠擴建前只發一張公告、決定早就定好，就不算 meaningful。</li>
+<li><b>Reprisals（A.10）</b>：不能報復去調查或提出疑慮的人，也要防止商業夥伴這樣做。假設：供應商開除向記者爆料的工人，品牌也要出手阻止。</li>
+</ul>
+<p>Commentary ¶3：多國企業的活動和永續發展之間 <i>“There should not be any contradiction”</i>。</p>
+<p class="src">OECD Ch. II pp.14–15。注意：A.10 是 reprisals，盡職調查從 A.11 開始。</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#3a7bd5"><h3>出了問題，公司要負多少責任？</h3>
+<p>UNGP 和 OECD 用同一個邏輯：<b>你和負面影響的關係</b>，決定你要做什麼。</p>
+<div class="ladder"><div class="a1"><b>Cause / contribute（造成或促成）</b>自己的活動造成或促成 → <b>avoid</b>，發生了要 <b>address</b>，包括提供或配合補救 (<i>remediation</i>)。<br>例：自家工廠把廢水排進河裡。</div>
+<div class="a2"><b>Directly linked（直接相連）</b>自己沒促成，但經由商業關係和你的營運、產品、服務直接相連 → <b>seek to prevent or mitigate</b>。<br>例：供應商用童工做出你品牌的產品。</div></div>
+<p>OECD A.13 還補一句：這樣做<b>不是把責任從真正造成的那家公司轉到你身上</b> (<i>not intended to shift responsibility</i>)。<span class="src">OECD Ch. II ¶A.11–13；S1 s.51</span></p>
+<p class="fun">生活版：你自己把飲料打翻在朋友家（cause）→ 要擦乾淨、要賠。你朋友養的狗咬了你帶來的同學（directly linked）→ 不是你咬的，但人是你帶來的，你要盡力防止、幫忙處理；責任還是在狗主人。</p>
+<div class="pops"><button class="pop more" data-pop="m2-dd"><span class="k">看詳細說明</span>盡職調查 due diligence 是什麼？ ▸</button></div>
+<template id="m2-dd" data-kind="more" data-title="盡職調查 (due diligence)">
+<p>原本是併購時「先查清楚對方有沒有問題」的意思。在負責任商業行為裡，指公司持續去找出自己可能對人和環境造成的負面影響，並處理它。</p>
+<p>OECD 的說法（A.11）：<i>“Carry out risk-based due diligence … to identify, prevent and mitigate actual and potential adverse impacts … and account for how these impacts are addressed.”</i></p>
+<p>四個動詞記起來：<b>identify → prevent → mitigate → account for</b>。「risk-based」的意思是先看風險最高、最嚴重的地方；盡職調查做多深，看個別情況而定。單元 8 會再看到 ESRS 對它的定義。</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#e0573a"><h3>考試會怎麼考？</h3>
+<div class="kd"><h4>考點</h4><ul>
+<li>CSR 的兩個條件：not legally required ＋ benefit parties other than the corporation。</li>
+<li>Global Compact：1999 Davos、first international formal recognition of the principle of responsibility、10 原則四領域（1–2 / 3–6 / 7–9 / 10）。</li>
+<li>UNGP：2011、Respect, Protect, Remedy、適用國家和企業、(a) cause/contribute (b) directly linked。</li>
+<li>OECD：2023、non legally binding、企業和投資人、NCPs、六類 General Policies、risk-based due diligence。</li>
+</ul></div>
+<div class="trap2"><h4>常見陷阱</h4><ul>
+<li>「OECD Guidelines 有法律拘束力」→ 錯。</li>
+<li>「UNGP 只適用於企業」→ 錯，國家和企業都適用。</li>
+<li>「directly linked 時公司要負起造成者的全部責任」→ 錯，只要 seek to prevent or mitigate，責任不轉移。</li>
+<li>「precautionary approach」是 Global Compact <b>Principle 7</b>（環境），不是人權或勞工。</li>
+<li>「遵守法律就是 CSR」→ 錯，CSR 是法律沒要求的部分。</li>
+</ul></div>
+</div>
+<a class="drill" href="https://finnli0410.github.io/sdm-quiz-drill/" target="_blank" rel="noopener">▶ 讀完去刷題：題庫第 2 章 CSR · UNGC · UNGP · OECD<small>打開題庫後點第 2 章（題庫沒有直接跳章的連結）</small></a>
+</section>
+<section class="unit" id="c3" data-title="單元 3｜Green Deal、CSRD、ESRS">
+<div class="uhead" data-noaudit style="background:linear-gradient(135deg,#6b4fcf,#8d7be3)"><div class="badge" style="color:#6b4fcf"><small>單元</small><b>3</b></div><h2>Green Deal、CSRD、ESRS <span class="en">EU reporting rules · Omnibus I · value chain</span></h2></div>
+<div class="mind"><h3>讀這一單元的心態</h3>
+<p>前一單元的國際文件都是「建議」。歐盟更進一步，用法律要求大公司公開報告自己的永續表現。這一單元就是這套規則的骨架。</p>
+<p>記一條鏈就好：<b>Green Deal 定目標 → CSRD 規定誰要報 → ESRS 規定報什麼、怎麼報</b>。後面單元 4–8 其實都是 ESRS 報告裡的一個區塊。</p></div>
+
+<div class="hook"><b>先講個故事</b>2026 年 2 月，歐盟用 Omnibus I 把 CSRD 的門檻從 250 名員工一口氣拉到 1,000 名：很多原本要寫永續報告的公司，突然「被放生」了。這一單元就是看這套「逼大公司交永續成績單」的規則。<span class="src">S2 s.9</span></div>
+<div class="sec" style="--acc:#6b4fcf"><h3>歐盟想達成什麼？</h3>
+<p>歐洲綠色政綱 (<dfn>European Green Deal</dfn>，歐盟執委會 2019/12/11 發布) 是歐盟的<b>新成長策略</b> (<i>new growth strategy</i>)：</p>
+<ul><li>2050 年溫室氣體 (<dfn>GHG</dfn>，greenhouse gases) 淨排放為零；</li>
+<li>保護、保存、強化歐盟的自然資本 (<i>natural capital</i>，森林、水、土壤等自然資源)；保護人民健康不受環境風險傷害；</li>
+<li><b>經濟成長和資源使用脫鉤</b> (<i>decouple economic growth from resource use</i>)：經濟成長，但用的資源不跟著變多；</li>
+<li>公正轉型 (<i>socially just transition</i>)：<i>“no person and no place is left behind”</i>；社會市場經濟 (<i>social market economy</i>)。</li></ul>
+<p class="src">S2 s.4</p>
+<p class="fun">Green Deal 是歐盟的「減肥計畫」，但不是少吃：照樣長肌肉（成長），只是不再靠多吃資源（脫鉤）。</p>
+</div>
+
+<div class="sec" style="--acc:#6b4fcf"><h3>誰要報告？報告什麼？</h3>
+<p><b>CSRD</b>（Corporate Sustainability Reporting Directive，企業永續報告指令）：大型公司和上市中小企業 (<dfn>listed SMEs</dfn>) 的非財務報告義務，報告三類因素：</p>
+<ul><li><b>E 環境</b>：氣候變遷的減緩與調適、生物多樣性、資源使用…</li>
+<li><b>S 社會</b>：平等機會、工作條件、人權與基本自由…</li>
+<li><b>G 治理</b>：管理機構的角色、遊說活動、和商業夥伴的關係…</li></ul>
+<p>資訊必須由法定會計師 (<i>statutory auditor</i>) 或經認可的獨立第三方<b>認證</b>；2024/1/1 起實施。<span class="src">S2 CSRD 頁（s.7 之後）</span></p>
+<p><b>ESRS</b>（European Sustainability Reporting Standards，歐洲永續報告準則，執委會 2023/7/31 通過）就是 CSRD 要用的報告格式：涵蓋完整的 E、S、G（含氣候、生物多樣性、人權）；讓<b>投資人</b>了解所投資公司的永續影響；和 <span class="term" data-term="issb" tabindex="0" role="button">ISSB</span> 與 <span class="term" data-term="gri" tabindex="0" role="button">GRI</span> 高度互通，避免公司重複報告；分階段適用。<span class="src">S2 s.7</span></p>
+<p class="fun">CSRD ＝ 學校規定「誰一定要交作業」；ESRS ＝ 作業的格式規定；auditor ＝ 改作業的老師。</p>
+<p>2026 年的 <b>Omnibus I</b> 指令把門檻大幅提高（員工 1,000 人以上且營收 4.5 億歐元以上），並加了 <i>Value Chain Cap</i>。數字只是輕度考點。</p>
+<div class="pops"><button class="pop more" data-pop="m3-omni"><span class="k">看詳細說明</span>Omnibus I 改了什麼？ ▸</button><button class="pop more" data-pop="m3-struct"><span class="k">看詳細說明</span>一份 CSRD 報告長什麼樣？ ▸</button></div>
+<template id="m3-omni" data-kind="more" data-title="Omnibus I（2026/2/24；2027、2028 實施）">
+<ul>
+<li>CSRD 只適用於員工 <b>超過 1,000 人</b>（原本 250）<b>且</b>營收 <b>超過 4.5 億歐元</b>（原本 5,000 萬）的公司。</li>
+<li><b>Value Chain Cap</b>（價值鏈上限）：員工少於 1,000 人的公司，可以拒絕提供自願揭露標準以外的資訊。用意是保護大公司價值鏈上的小供應商，不會被要求填一大堆資料。</li>
+<li>會員國可以豁免「不再符合新門檻、原本 2025、2026 年要報告」的公司。</li>
+</ul>
+<p>考試以概念為主：知道 Omnibus I 是「簡化、縮小 CSRD 適用範圍」就夠，數字不是重點。<span class="src">S2 s.9</span></p>
+</template>
+<template id="m3-struct" data-kind="more" data-title="CSRD 報告的結構（S2 s.18）">
+<p>A) <b>Introductory statement</b>（開場說明）</p>
+<p>B) <b>ESRS 2 General Disclosures</b>（一般揭露），四塊：1) Basis for preparation（編製基礎）2) Governance 3) Strategy 4) Impact, risk and opportunity management。</p>
+<h4>課程主線就是 ESRS 2 的揭露要求 (disclosure requirements)</h4>
+<ul>
+<li><b>SBM-1</b> Strategy, business model and value chain → 單元 4</li>
+<li><b>SBM-2</b> Interests and views of stakeholders → 單元 5</li>
+<li><b>SBM-3</b> Material impacts, risks and opportunities and their interaction with strategy and business model → 單元 6、7</li>
+<li><b>GOV</b> Governance → 單元 8</li>
+</ul>
+<p>SBM 是 Strategy and Business Model 的縮寫。ESRS 1 裡三個報告區塊 (<i>reporting areas</i>) 的定義：GOV 在單元 8，IRO 和 MT 在單元 6。</p>
+<p class="src">S2 s.18；Course instructions p.18。各 DR 的完整清單（S2 s.19–21）標 N/A for the quiz。</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#6b4fcf"><h3>要報到價值鏈多遠？</h3>
+<p>價值鏈 (<dfn>value chain</dfn>) 是產品從原料到客人手上、再到丟棄的整條鏈；上游 (<dfn>upstream</dfn>) 是供應商那一側，下游 (<dfn>downstream</dfn>) 是客戶、使用、廢棄那一側。</p>
+<p>ESRS 1 要求永續報告延伸到：經由<b>直接和間接商業關係</b>、和公司相連的上游和下游<b>重大</b>影響、風險與機會。但<b>不用</b>報價值鏈上每一個參與者 (<i>not each and every actor</i>)，只要重大的資訊。<span class="src">S2 s.31</span></p>
+<div class="pops"><button class="pop more" data-pop="m3-vc"><span class="k">看原文</span>Value chain 英文原句 ▸</button></div>
+<template id="m3-vc" data-kind="more" data-title="Value chain information 原文（ESRS 1，S2 s.31）"><p class="q">The sustainability statement shall include “material impacts, risks and opportunities connected with the undertaking through its direct and indirect business relationships in the upstream and/or downstream value chain”.</p><p class="q">“[It] does not require information on each and every actor in the value chain but only the inclusion of material upstream and downstream value chain information.”</p><p>中文：永續報告要涵蓋經由直接和間接商業關係、和公司相連的上下游重大影響、風險與機會；但不要求每一個價值鏈參與者的資訊，只要求重大的上下游資訊。</p></template>
+<p><dfn>material</dfn>（重大）＝重要到會影響判斷；<i>undertaking</i> 是 ESRS 對「報告公司」的正式說法。</p>
+<p class="fun">不用交整本通訊錄，只交「重要聯絡人」。</p>
+</div>
+
+<div class="sec" style="--acc:#e0573a"><h3>考試會怎麼考？</h3>
+<div class="kd"><h4>考點</h4><ul>
+<li>Green Deal：new growth strategy、2050 net zero、decouple growth from resource use、no person and no place left behind。</li>
+<li>CSRD：大型公司＋上市 SMEs、E/S/G 三類、須第三方認證、2024/1/1。</li>
+<li>ESRS：2023/7/31、完整 E/S/G、資訊給投資人、與 ISSB、GRI 互通、分階段。</li>
+<li>報告結構：Introductory statement ＋ ESRS 2（basis for preparation、governance、strategy、IRO management）。</li>
+<li>Value chain：direct and indirect business relationships、upstream and/or downstream，只要 material 資訊。</li>
+</ul></div>
+<div class="trap2"><h4>常見陷阱</h4><ul>
+<li>「CSRD 要求列出價值鏈上每一個 actor 的資訊」→ 錯。</li>
+<li>CSRD 是「誰要報」的指令；ESRS 是「怎麼報」的準則，別對調。</li>
+<li>「Green Deal 主張停止經濟成長」→ 錯，它本身就是成長策略，重點是脫鉤。</li>
+<li>CSRD 資訊不是公司自己說了算，要 statutory auditor 或獨立第三方認證。</li>
+</ul></div>
+</div>
+<a class="drill" href="https://finnli0410.github.io/sdm-quiz-drill/" target="_blank" rel="noopener">▶ 讀完去刷題：題庫第 3 章 Green Deal · CSRD · ESRS · SBM-1<small>打開題庫後點第 3 章（題庫沒有直接跳章的連結）</small></a>
+</section>
+<section class="unit" id="c4" data-title="單元 4｜SBM-1 商業概念">
+<div class="uhead" data-noaudit style="background:linear-gradient(135deg,#e07b24,#f0a35f)"><div class="badge" style="color:#c55f0a"><small>單元</small><b>4</b></div><h2>SBM-1：把永續寫進商業模式 <span class="en">Circular economy · LCA · ecodesign · GHG scopes · CSV · BoP · social business</span></h2></div>
+<div class="mind"><h3>讀這一單元的心態</h3>
+<p>ESRS 的 SBM-1 問的是：你的策略和商業模式，怎麼跟永續扯上關係？這一單元是一個工具箱，前半是「做法」（循環經濟、生命週期評估、生態化設計、碳排範疇），後半是「做好事也能賺錢」的三種策略想法。</p>
+<p>考法幾乎都是「這個定義屬於哪個概念」，所以每個概念記一句話就好。</p></div>
+<div class="hook"><b>先講個故事</b>Patagonia 鼓勵你把壞掉的外套<b>拿回來修</b>，而不是再買一件新的：「修理你的裝備，是我們對服裝生產、消費和擁有新模式的承諾。」一家賣衣服的公司叫你少買衣服，這就是循環經濟。<span class="src">S2 s.36</span></div>
+
+<div class="sec" style="--acc:#e07b24"><h3>怎麼讓東西不要「用完就丟」？</h3>
+<p><b>循環經濟</b> (<dfn>circular economy</dfn>)：把現在「拿資源 → 做產品 → 丟掉」(<i>take, make, and dispose</i>) 的直線模式，改成<b>丟棄最少</b>的系統。<span class="src">S2 s.33（Deutz 2020）</span></p>
+<p>課堂的圖（Korhonen et al. 2018）：越<b>內圈</b>（重複使用 → 再製造 → 回收）越省資源、省能源，也越划算，所以要讓價值盡量久留在內圈。<span class="src">S2 s.34</span></p>
+<p class="fun">修 ＞ 轉送 ＞ 回收 ＞ 丟掉。能修就別回收，回收是最後一道防線，不是第一選擇。</p>
+<div class="pops"><button class="pop case" data-pop="c4-patagonia"><span class="k">案例</span>Patagonia：修理、分享、回收 ▸</button></div>
+<template id="c4-patagonia" data-kind="case" data-title="Patagonia（S2 s.36）">
+<h4>做法</h4><p>Patagonia 提供衣物修理服務，邀請顧客 <i>“repair, share, and recycle your gear”</i>（修理、分享、回收你的裝備）。</p>
+<h4>原文</h4><p class="q">“Fixing your gear is part of our commitment to a new model for the production, consumption, and ownership of apparel—we’re taking responsibility for our products for the whole of their lifecycle.”</p>
+<p>中文：修理裝備是我們對服裝生產、消費、擁有新模式的承諾；我們為產品的整個生命週期負責。</p>
+<h4>考試怎麼用</h4><p>它是課堂上<b>循環經濟</b>的例子：延長產品壽命、讓價值留在內圈（修理、分享），回收排在後面。關鍵詞「whole of their lifecycle」也連到下一節的生命週期。</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#e07b24"><h3>怎麼知道一個產品對環境傷害多大？</h3>
+<p><b>生命週期評估</b> (<dfn>LCA</dfn>，Life Cycle Assessment)：依 ISO 14040，把一個產品<b>從搖籃到墳墓</b>的投入、產出和潛在環境影響，全部整理並評估。<span class="src">S2 s.37</span></p>
+<p>四個階段：<b>目標與範圍</b> (<i>goal and scope</i>) → <b>盤查分析</b> (<i>inventory analysis</i>，列出用了什麼、排了什麼) → <b>影響評估</b> (<i>impact assessment</i>) → <b>解讀</b> (<i>interpretation</i>)。</p>
+<p class="mn">「定、盤、評、讀」：先定範圍，再盤點，再評影響，最後解讀。</p>
+<p><b>生態化設計</b> (<dfn>ecodesign</dfn>)：Michelin 的說法是一個<b>創新框架</b>，靠了解整個生命週期的影響、加上跨專業合作，找出降低整體環境足跡的方法。因為一個專案約 <b>80%</b> 的環境影響在<b>設計和開發階段</b>就決定了。<span class="src">S2 Michelin ecodesign 頁</span></p>
+<p class="fun">LCA 是「體檢報告」，ecodesign 是「看完報告後改菜單」。而且病要在設計圖上治，等產品做出來就晚了（80%）。</p>
+<div class="pops"><button class="pop case" data-pop="c4-michelin"><span class="k">案例</span>Michelin：LCA 怎麼餵給 ecodesign ▸</button></div>
+<template id="c4-michelin" data-kind="case" data-title="Michelin 的 LCA 與 ecodesign（S2，s.37 之後兩頁）">
+<h4>LCA 在 Michelin 是什麼</h4>
+<ul><li>一個<b>可量化</b> (<i>quantifiable</i>)、<b>多準則</b> (<i>multi-criteria</i>) 的工具，評估人類活動對環境的影響。</li>
+<li>在產品、服務或活動的<b>每一個生命週期階段</b>，評估<b>好幾種</b>環境影響。</li>
+<li>結果用在 <b>ecodesign</b>，引導找出把影響降到最低的方法。</li></ul>
+<h4>Ecodesign 同時處理兩件事</h4>
+<ol><li><b>降低影響</b> (<i>reduction</i>)。</li>
+<li><b>影響轉移</b> (<i>transfer</i>)：從生命週期的一個階段轉到另一個階段，或從一種影響轉成另一種。投影片舉的例子是 100% 天然橡膠。</li></ol>
+<p>「影響轉移」的意思（這裡用一般常識說明，不是投影片內容）：假設改用天然橡膠減少了石油原料，但可能把壓力轉到種植園的土地使用上。ecodesign 要看到這種轉移，避免「這裡變好、那裡變更糟」。</p>
+<h4>考試怎麼用</h4><p>Michelin 是 LCA ＋ ecodesign 的課堂例子。記住 quantifiable、multi-criteria、each stage of the life cycle、80% at design phase、reduction and transfer。（Michelin 報告分析頁 s.24–25 標 N/A，不考。）</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#e07b24"><h3>碳排放要算到哪裡？</h3>
+<p>依溫室氣體盤查議定書 (<dfn>GHG Protocol</dfn>)，排放分三個範疇 (<dfn>Scope</dfn>)：</p>
+<table class="sumt"><tr><th>範疇</th><th>算什麼</th></tr>
+<tr><td><b>Scope 1</b> 直接</td><td>公司自己的設施、車輛</td></tr>
+<tr><td><b>Scope 2</b> 間接</td><td>買來自用的電、蒸汽、暖氣、冷氣</td></tr>
+<tr><td><b>Scope 3</b> 間接</td><td>其他所有上下游：上游如買的商品服務、運輸、商務旅行、員工通勤；下游如售出產品的使用、廢棄處理、投資</td></tr></table>
+<p class="fun">1 ＝ 自家廚房冒的煙；2 ＝ 你家電費背後發電廠冒的煙；3 ＝ 從買菜到客人吃完丟垃圾，整條路上別人冒的煙。</p>
+<p class="src">S2 s.42</p>
+</div>
+
+<div class="sec" style="--acc:#e07b24"><h3>做好事能不能也賺錢？三種想法怎麼分？</h3>
+<p><b>① 創造共享價值</b> (<dfn>CSV</dfn>，Creating Shared Value，Porter &amp; Kramer 2011)：用<b>同時為社會創造價值</b>的方式創造經濟價值。公司是<b>以企業身分、不是以慈善捐款人身分</b> (<i>not as charitable donors</i>) 解決社會問題；是<b>額外創造價值</b>，不是把利潤重新分配。三條路：重新構想<b>產品與市場</b>、重新定義<b>價值鏈的生產力</b>、促進<b>在地產業聚落</b>發展。<span class="src">S2 s.44–49</span></p>
+<p><b>② 金字塔底層</b> (<dfn>BoP</dfn>，Bottom of the Pyramid，Prahalad、Hammond、Hart)：把<b>貧窮當成跨國企業的商機</b>。為全球約 40 億窮人調整產品；<b>以量補價</b>（賣得多來彌補利潤薄）；同時提升窮人的生活水準和購買力。<span class="src">S2 s.50–51</span></p>
+<p><b>③ 社會企業</b> (<dfn>social business</dfn>，Yunus)：<b>為了社會目標</b>而做的事業 (<i>cause-driven business</i>)。投資人可以<b>慢慢拿回本金，但不能拿任何股利</b>；公司要<b>回收所有成本而且賺錢</b>，同時達成社會目標。<span class="src">S2 s.52</span></p>
+<p class="fun">CSV：「我賺錢，社會也變好，股東照樣分紅」。BoP：「窮人也是客人，薄利多銷」。Social business：「賺的錢一毛都不分，全部留給目標」。</p>
+<p class="mn">看「錢去哪」：CSV 錢給股東、BoP 錢給跨國企業、social business 錢留在公司。</p>
+<div class="pops"><button class="pop more" data-pop="m4-csv"><span class="k">看原文</span>CSV、BoP、social business 原文定義 ▸</button><button class="pop case" data-pop="c4-yunus"><span class="k">案例</span>Yunus 讀物：盆栽人、Grameen Danone 和其他合資 ▸</button></div>
+<template id="m4-csv" data-kind="more" data-title="三個概念的原文（S2 s.44–52）">
+<h4>CSV</h4>
+<p class="q">Shared value: “creating economic value in a way that also creates value for society by addressing its needs and challenges.”</p>
+<p>中文：用一種同時回應社會需求與挑戰、為社會創造價值的方式，來創造經濟價值。</p>
+<p class="q">“Business acting as business, not as charitable donors, are the most powerful force for addressing the pressing issues we face.”</p>
+<p>中文：企業用企業的方式行動（不是當慈善捐款人），才是解決迫切問題最強的力量。</p>
+<p>其他重點：公司目的要重新定義為創造共享價值，<i>not just profit per se</i>（不只是利潤本身）；<i>“societal needs, not just conventional economic needs, define markets”</i>（社會需求也定義市場）。根源：企業需要成功的社區（需求、公共資產、支持性環境），社區也需要成功的企業；要跳出狹隘的企業責任觀。</p>
+<h4>BoP</h4>
+<p class="q">“A market-based model of economic development that promises to simultaneously alleviate widespread poverty while providing growth and profits for multinational corporations (MNCs).”</p>
+<p>中文：一種以市場為基礎的經濟發展模式，同時減輕普遍貧窮、又給跨國企業 (<i>MNCs</i>) 帶來成長和利潤。</p>
+<h4>Social business</h4>
+<p class="q">“…the investors/owners can gradually recoup the money invested, but cannot take any dividend beyond that point… The company must cover all costs and make profit, at the same time achieve the social objective…”</p>
+<p>中文：投資人可以慢慢拿回投入的錢，但超過本金就不能再拿任何股利；投資的目的純粹是社會目標。公司必須回收所有成本並獲利，同時達成社會目標，例如窮人的醫療、住宅、金融服務，營養不良兒童的營養，安全飲水，再生能源。</p>
+</template>
+<template id="c4-yunus" data-kind="case" data-title="Yunus et al. 2010《Building Social Business》導論">
+<h4>盆栽人 (bonsai people)</h4>
+<p>把最好的種子種在小花盆裡，它只會長幾吋高。種子沒問題，是土不夠。Yunus 說窮人就是盆栽人：貧窮不是窮人造成的，是社會沒給他們足夠的土壤（體制和環境）。<span class="src">pp.xv–xvi</span></p>
+<h4>人不是一維的</h4>
+<p>傳統經濟學把人看成只追求私利的<b>一維的人</b> (<i>one-dimensional person</i>)。Yunus 要換成<b>多維的人</b> (<i>multidimensional person</i>)：同時有自私 (<i>selfish</i>) 和無私 (<i>selfless</i>) 的一面。所以需要<b>兩種企業</b>：一種追求個人利潤，一種建立在無私的一面上，就是社會企業。<span class="src">p.xvii</span></p>
+<h4>社會企業的讀物說法</h4>
+<p><i>“non-loss, non-dividend company”</i>：不虧損、不分紅的公司。它是企業，因為必須<b>自給自足</b> (<i>self-sustaining</i>，收入夠付自己的成本)；盈餘一部分拿去擴張，一部分留作準備。<i>“the company makes a profit—but no one takes the profit”</i>：公司有賺錢，但沒有人把錢拿走。Owner 只能在一段時間內拿回投入的金額。<span class="src">p.xvii</span></p>
+<h4>錢從哪裡來</h4>
+<p>原本捐給慈善的錢、想分享「改變別人生活之樂」的投資人、從營利事業轉過來的錢、政府社會計畫的預算、營利企業的社會責任基金。<span class="src">pp.xvii–xviii</span></p>
+<h4>Grameen 合資案例</h4>
+<ul>
+<li><b>Grameen Danone</b>（2005，第一個）：便宜、加了微量營養素的兒童優格，對抗孟加拉兒童營養不良。成功<b>不看利潤</b>，看<b>每年有多少孩子脫離營養不良</b>；owners 承諾除了拿回原始投資，<b>不拿任何股利</b>。</li>
+<li><b>Grameen Veolia Water</b>：在砷污染嚴重的村莊賣平價安全飲水。</li>
+<li><b>BASF Grameen</b>：藥劑處理過的蚊帳，防瘧疾等蚊媒疾病。</li>
+<li><b>Grameen Intel</b>：用資通訊科技解決農村窮人的問題（例如醫療）。</li>
+<li><b>Grameen Adidas</b>：平價鞋，讓沒有人赤腳，本質是健康介入。</li>
+<li><b>Otto Grameen</b>：成衣工廠，僱用經濟上被邊緣化的人。</li>
+</ul>
+<p class="src">pp.xviii–xix</p>
+<h4>投資怎麼決定</h4>
+<p>營利公司先要確保最低報酬率；社會企業的投資依<b>社會目的</b>決定，只要能自給自足就做，甚至可以投資報酬率接近零的專案來創造工作。<span class="src">p.xix</span></p>
+<h4>考試怎麼用</h4>
+<p>分辨三件事：社會企業會賺錢（不是慈善）、但不分紅、成功看社會成果。Grameen Danone 的「看孩子數不看利潤」最常被拿來考。</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#e0573a"><h3>考試會怎麼考？</h3>
+<div class="kd"><h4>考點</h4><ul>
+<li>循環經濟：取代 take, make, and dispose；內圈越省；Patagonia 是例子。</li>
+<li>LCA：ISO 14040、整個生命週期、四階段（定、盤、評、讀）；Michelin：可量化、多準則、每個階段。</li>
+<li>Ecodesign：創新框架；80% 影響在設計階段決定；處理降低和轉移。</li>
+<li>Scope 1／2／3 分得出來，尤其「買的電」是 Scope 2、「售出產品的使用」是 Scope 3。</li>
+<li>CSV 三條路、not as charitable donors；BoP 以量補價；social business 不分紅、要賺錢。</li>
+</ul></div>
+<div class="trap2"><h4>常見陷阱</h4><ul>
+<li>「CSV 就是企業做慈善」→ 錯，剛好相反。</li>
+<li>「CSV 是把利潤重新分配給社會」→ 錯，是額外創造價值。</li>
+<li>「社會企業不能賺錢」→ 錯，必須回收所有成本並獲利，只是不分紅。</li>
+<li>「社會企業投資人永遠拿不回本金」→ 錯，可以慢慢拿回本金。</li>
+<li>「BoP 是非營利模式」→ 錯，它要給跨國企業帶來成長和利潤。</li>
+<li>買來的電算 Scope 1 → 錯，是 Scope 2。</li>
+</ul></div>
+</div>
+
+<a class="drill" href="https://finnli0410.github.io/sdm-quiz-drill/" target="_blank" rel="noopener">▶ 讀完去刷題：題庫第 3 章 Green Deal · CSRD · ESRS · SBM-1<small>打開題庫後點第 3 章（題庫沒有直接跳章的連結）</small></a>
+<p class="src">情境應用題（例如「這家公司在做 CSV 還是 BoP」）在題庫第 8 章。</p>
+</section>
+<section class="unit" id="c5" data-title="單元 5｜利害關係人 Stakeholders">
+<div class="uhead" data-noaudit style="background:linear-gradient(135deg,#16968f,#2fbfb6)"><div class="badge" style="color:#0d7a74"><small>單元</small><b>5</b></div><h2>利害關係人 Stakeholders <span class="en">ESRS stakeholders · Freeman 1984 · controversy</span></h2></div>
+<div class="mind"><h3>讀這一單元的心態</h3>
+<p>公司不是活在真空裡，有一大群人能影響它、或被它影響。這一單元問兩件事：這群人是誰（定義和分類）、公司要怎麼管跟他們的關係（Freeman 的三個層次）。</p></div>
+<div class="hook"><b>先講個故事</b>Freeman 1984 年寫了一句很嚇人的話：有些公司必須把<b>恐怖組織</b>也算成利害關係人。不是因為他們「正當」，而是因為他們真的能影響公司營運，不處理就會出事。<span class="src">Freeman ch.3 p.53</span></div>
+
+<div class="sec" style="--acc:#16968f"><h3>誰算利害關係人？</h3>
+<p><b>Freeman 的定義</b>（考試最愛）：任何<b>能影響</b>、或<b>被影響</b>組織目標達成的團體或個人。英文關鍵句：<i>“any group or individual who can affect or is affected by the achievement of the organization’s objectives”</i>。<span class="src">S4 s.19（Freeman p.46）</span></p>
+<p class="fun">只要「你動得了他」或「他動得了你」，就算。喜不喜歡他，不重要。</p>
+<p><b>ESRS 1 的版本</b>：<i>those who can affect or be affected by the undertaking</i>（能影響或被公司影響的人），分兩大類：</p>
+<ul><li>(a) <b>受影響的利害關係人</b> (<i>affected stakeholders</i>)：利益會被公司活動和整條價值鏈的商業關係影響（正面或負面）的人。</li>
+<li>(b) <b>永續報告的使用者</b> (<i>users of sustainability statements</i>)：財務報告的主要使用者（投資人、放款人、其他債權人），加上其他使用者（商業夥伴、工會、NGO、政府、分析師、學者）。</li></ul>
+<p class="src">S4 s.16</p>
+<div class="pops"><button class="pop case" data-pop="c5-terror"><span class="k">案例</span>Freeman：恐怖組織、EPA，和一個員工的五種身分 ▸</button></div>
+<template id="c5-terror" data-kind="case" data-title="Freeman 讀物裡的例子（ch.3）">
+<h4>連「不正當」的團體都算</h4>
+<p>Freeman 說：雖然很難承認，但如果恐怖組織能大幅影響公司營運，從策略管理的角度就必須把它當利害關係人，並準備對策。重點：定義<b>刻意很寬</b>，看的是「能不能影響」，不是「正不正當」。<span class="src">p.53</span></p>
+<h4>籠統 vs 具體 (generic vs specific)</h4>
+<p>「政府」只是一個類別；真正會出手影響公司的是具體機構，例如美國環保署 EPA、職業安全衛生署 OSHA、聯邦貿易委員會 FTC、國會。所以分析要從類別圖再往下一步，列出<b>具體</b>的利害關係人。<span class="src">pp.54–55</span></p>
+<h4>利害關係人角色組 (stakeholder role set)</h4>
+<p>同一個人可以同時有好幾個身分：一個員工可能也是顧客、工會成員、股東、某政黨黨員、消費者團體成員。這些身分的期待可能互相衝突。<span class="src">p.57</span></p>
+<h4>考試怎麼用</h4><p>「Freeman 只算合法、正當的團體」是錯的；generic vs specific 和 role set 都可能出題。</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#16968f"><h3>Freeman 怎麼管理這群人？</h3>
+<p>Freeman 的大問題：<b>組織要怎麼調整自己，才能和外部環境對齊？</b>這是一套關於<b>管理者行為</b>的框架，目標是從<b>策略規劃走到策略行動</b>。<span class="src">S4 s.19</span></p>
+<p>三個分析層次（S4 s.21）：</p>
+<div class="flow" style="--acc:#16968f"><span><b>Rational 理性層</b>誰是利害關係人？他們的利害是什麼？→ 畫地圖</span><i>→</i><span><b>Process 流程層</b>公司用哪些流程管這些關係？</span><i>→</i><span><b>Transactional 交易層</b>實際怎麼跟他們談、怎麼交換？</span></div>
+<p class="fun">理性層＝列出全班名單和誰跟誰好；流程層＝排出固定的開會流程；交易層＝真的去跟同學談分工。</p>
+<p>三層要<b>互相吻合</b> (<i>fit</i>)，合起來就是<b>利害關係人管理能力</b> (<i>Stakeholder Management Capability</i>)。如果公司老是被嚇到、老是怪罪利害關係人 (<i>“Blame the Stakeholder”</i>)，代表地圖畫錯了。<span class="src">Freeman pp.73–74</span></p>
+<div class="pops"><button class="pop more" data-pop="m5-levels"><span class="k">看詳細說明</span>三個層次逐層拆開（含 stake × power） ▸</button></div>
+<template id="m5-levels" data-kind="more" data-title="Freeman 的三個層次">
+<h4>1. 理性層 (rational)：辨識和分類</h4>
+<p>先畫<b>利害關係人地圖</b> (<i>stakeholder map</i>)：公司在中間，周圍是股東、金融圈、社運團體、顧客、消費者團體、員工、政府、政治團體、同業公會、競爭者等。<span class="src">S4 s.20</span></p>
+<p>再用兩個維度分類（S4 s.22；Freeman pp.60–63）：</p>
+<table class="sumt"><tr><th>利害 (stake)</th><th>權力 (power)</th><th>典型</th></tr>
+<tr><td>股權利益 (<i>equity interest</i>)</td><td>投票權 (<i>voting</i>)</td><td>股東</td></tr>
+<tr><td>市場利害 (<i>market stake</i>)</td><td>經濟權力 (<i>economic</i>)</td><td>顧客、供應商</td></tr>
+<tr><td>影響者 (<i>influencer</i>／<i>kibitzer</i>)</td><td>政治權力 (<i>political</i>)</td><td>政府</td></tr></table>
+<p>表的對角線是傳統管理的看法；真實世界很亂，例如工會同時用政治權力和退休基金的股權。<i>kibitzer</i> 原意是「在旁邊出意見的人」，投影片把政府放在這格。</p>
+<p>Freeman 第 4 章再把利害的<b>性質</b>分五種（S4 s.23）：經濟、技術、社會（公司在社會中的位置、輿論、社會的許可、產品影響）、政治（社會議題常變成政治過程、遊說）、管理（利害關係人可能逼公司改管理制度、流程、風格和價值觀）。</p>
+<p class="mn">五種性質「經技社政管」。</p>
+<h4>2. 流程層 (process)</h4>
+<p>公司要用一串問題調整作業程序（S4 s.24）：策略方向（使命是什麼？）→ 策略方案（走哪條路？）→ 預算（資源怎麼分？）→ 控制（有沒有在軌道上？）→ 結構與系統（需要什麼組織和制度？）。讀物舉的流程例子：投資組合分析 (<i>portfolio analysis</i>)、策略檢討 (<i>strategic review</i>)、環境掃描 (<i>environmental scanning</i>)。</p>
+<h4>3. 交易層 (transactional)</h4>
+<p>實際和利害關係人互動、談判。經理人要懂對方被「支付」的是什麼 (<i>“currencies”</i>，不一定是錢；例如可能是資訊、參與決策的機會)，想清楚怎麼讓對方和公司<b>同時「贏」</b>。<span class="src">p.73</span></p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#16968f"><h3>爭議 (controversy) 是怎麼來的？</h3>
+<p>課堂定義：當<b>公司說自己在做的</b>和<b>其他利害關係人看到的</b>之間有落差，就產生爭議。公司的說法在它的報告裡；爭議多半來自外部（媒體、NGO、法院等）。<span class="src">S3c s.13–14</span></p>
+<p class="fun">公司說「我很環保」，鄰居說「那你家後面那條河怎麼黑了」，落差就是爭議。</p>
+<div class="pops"><button class="pop case" data-pop="c5-coke"><span class="k">案例</span>Coca-Cola 印度地下水爭議（2000 年代） ▸</button></div>
+<template id="c5-coke" data-kind="case" data-title="Coca-Cola 在印度（S3c s.14）">
+<h4>背景</h4><p>2000 年代。取得安全飲水是千禧年發展目標 (<i>Millennium Development Goals</i>) 之一。</p>
+<h4>落差在哪</h4><p>Coca-Cola 認為自己<b>有權</b>開採某些地下水；其他利害關係人<b>質疑這個權利</b>，並認為公司要為水資源的負面影響負責。</p>
+<h4>考試怎麼用</h4><p>這是 controversy 定義的課堂例子：公司的說法 vs 利害關係人觀察到的，兩邊不一致。也可以用單元 6 的眼光看：抽水對當地的影響是 impact。投影片沒有給更多細節，題目不會考事件經過。</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#e0573a"><h3>考試會怎麼考？</h3>
+<div class="kd"><h4>考點</h4><ul>
+<li>Freeman 定義：<i>can affect or is affected by</i> 組織目標的達成；刻意很寬。</li>
+<li>ESRS：affected stakeholders vs users of sustainability statements，各有哪些人。</li>
+<li>三層次 rational／process／transactional；Stakeholder Management Capability ＝ 三層 fit。</li>
+<li>Stake（equity／market／influencer）× power（voting／economic／political）；五種利害性質。</li>
+<li>Controversy ＝ 公司說的 vs 利害關係人看到的有落差；Coca-Cola 印度。</li>
+</ul></div>
+<div class="trap2"><h4>常見陷阱</h4><ul>
+<li>「利害關係人只包括和公司有合約的人」→ 錯。</li>
+<li>「Freeman 排除不正當團體」→ 錯，恐怖組織都算。</li>
+<li>把 NGO、工會放進「affected stakeholders」當唯一答案 → 在 ESRS 裡它們被列在 <b>users</b> 那一類（但他們也可能同時受影響）。</li>
+<li>Rational 層不是「做交易」，是辨識和分類；「currencies」「win-win」屬於 transactional 層。</li>
+</ul></div>
+</div>
+
+<a class="drill" href="https://finnli0410.github.io/sdm-quiz-drill/" target="_blank" rel="noopener">▶ 讀完去刷題：題庫第 4 章 Stakeholders &amp; Freeman<small>打開題庫後點第 4 章（題庫沒有直接跳章的連結）</small></a>
+</section>
+<section class="unit" id="c6" data-title="單元 6｜IRO、雙重重大性、環境">
+<div class="uhead" data-noaudit style="background:linear-gradient(135deg,#2e9e5b,#5cbf84)"><div class="badge" style="color:#1c7444"><small>單元</small><b>6</b></div><h2>IRO、雙重重大性、OECD 環境章 <span class="en">IRO · double materiality · OECD Environment · logic model</span></h2></div>
+<div class="mind"><h3>讀這一單元的心態</h3>
+<p>這是整門課最核心、最常考的一單元。ESRS 要公司回答：哪些永續議題對你「重大」？答案要從兩個方向看，這就是雙重重大性。</p>
+<p>抓住<b>方向</b>就贏一半：公司 → 世界，還是世界 → 公司的荷包。</p></div>
+<div class="hook"><b>先講個故事</b>單元 5 的 Coca-Cola 印度案：當地人說公司抽地下水傷了水資源，這是公司<b>對世界</b>的影響。<b>假設</b>反過來，乾旱讓工廠沒水可用、被迫停工，那就是世界<b>對公司荷包</b>的影響。同一口井，兩個方向，這就是雙重重大性。<span class="src">案例：S3c s.14；乾旱停工是假設</span></div>
+
+<div class="sec" style="--acc:#2e9e5b"><h3>IRO 和 MT 是什麼？</h3>
+<p>ESRS 1 的兩個報告區塊 (<i>reporting areas</i>)：</p>
+<ul><li><b>IRO</b>（Impact, risk and opportunity management，影響、風險與機會的管理）：公司<b>找出</b>影響、風險和機會並<b>評估重大性</b>，再用政策和行動<b>管理</b>重大議題的流程。</li>
+<li><b>MT</b>（Metrics and targets，指標與目標）：公司的表現，包括設了什麼目標、離目標還有多遠。</li></ul>
+<p>兩個名詞（S5 s.5）：</p>
+<ul><li><b>impacts</b>（影響）：公司業務相關的正面和負面永續影響，包括<b>實際</b>和<b>潛在未來</b>的，用 <i>impact materiality assessment</i> 找出來。</li>
+<li><b>risks and opportunities</b>（風險與機會）：公司的永續相關<b>財務</b>風險與機會，包括來自對自然、人力、社會資源的<b>依賴</b> (<i>dependencies</i>)，用 <i>financial materiality assessment</i> 找出來。</li></ul>
+<p class="src">S5 s.4–5</p>
+</div>
+
+<div class="sec" style="--acc:#2e9e5b"><h3>雙重重大性：兩個方向各問什麼？</h3>
+<div class="ladder"><div class="a1"><b>影響重大性 Impact materiality</b>公司 → 人與環境。公司對人或環境有重大的實際或潛在、正面或負面影響（短、中、長期）。</div>
+<div class="a2"><b>財務重大性 Financial materiality</b>世界 → 公司財務。永續議題引發、或可合理預期會引發對公司的重大財務影響。</div></div>
+<p class="fun">影響重大性＝「你對世界做了什麼」；財務重大性＝「世界對你的荷包做了什麼」。兩個都要看，所以叫「雙重」。</p>
+<p>規則：雙重重大性<b>有兩個維度</b>；<b>通常從影響評估開始</b>，但也可能有和公司自身影響無關的重大風險與機會。<span class="src">S5 s.6</span></p>
+<div class="pops"><button class="pop more" data-pop="m6-dm"><span class="k">看原文</span>兩個定義的英文原句 ▸</button></div>
+<template id="m6-dm" data-kind="more" data-title="雙重重大性原文（ESRS 1，S5 s.6、7、10）">
+<p class="q">“Double materiality has two dimensions: impact materiality and financial materiality. In general the starting point is the assessment of impacts although there may also be material risks and opportunities that are not related to the undertaking’s impacts.”</p>
+<p>中文：雙重重大性有兩個維度。一般從影響評估開始，但也可能有和公司影響無關的重大風險與機會。</p>
+<p class="q">Impact materiality: “A sustainability matter is material from an impact perspective when it pertains to the undertaking’s material actual or potential, positive or negative impacts on people or the environment over the short-, medium- or long-term.”</p>
+<p>中文：一個永續議題，如果涉及公司對人或環境重大的實際或潛在、正面或負面影響（短中長期），就具有影響重大性。</p>
+<p class="q">Financial materiality: “A sustainability matter is material from a financial perspective if it triggers or could reasonably be expected to trigger material financial effects on the undertaking.”</p>
+<p>中文：一個永續議題，如果引發或可合理預期會引發對公司的重大財務影響，就具有財務重大性。</p>
+<p class="src">嚴重度（scale／scope／irremediable，S5 s.9）和財務影響清單（S5 s.11）標 N/A，不考。</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#2e9e5b"><h3>OECD 環境章要企業做什麼？</h3>
+<p>OECD 準則第六章先列出企業可能涉入的環境負面影響：<b>氣候變遷、生物多樣性流失、陸地海洋淡水生態系退化、森林砍伐、空氣水土污染、廢棄物（含有害物質）管理不當</b>。<span class="src">OECD Ch. VI p.33</span></p>
+<p class="mn">六大傷害「氣、生、態、林、污、廢」。</p>
+<p>企業應該（S5 s.18–19）：</p>
+<ul><li>建立<b>環境管理系統</b>，涵蓋營運、產品、服務的<b>整個生命週期</b>，包括做以風險為基礎的盡職調查；</li>
+<li>準備<b>應變計畫</b> (<i>contingency plans</i>)，預防、減緩、控制嚴重的環境和健康損害；</li>
+<li><b>預防原則</b>：面對嚴重或不可逆損害的威脅，<b>不能拿「科學還不完全確定」當拖延的理由</b>；</li>
+<li>持續改善環境表現；和受影響的利害關係人有意義地溝通；給員工環境、健康、安全的教育訓練；促成對環境負責、又有經濟效率的公共政策。</li></ul>
+<p class="fun">預防原則＝「煙霧警報響了，不用先確定是不是真的失火才去關瓦斯」。</p>
+<div class="pops"><button class="pop more" data-pop="m6-oecd"><span class="k">看詳細說明</span>這些話實際上要企業做什麼？ ▸</button></div>
+<template id="m6-oecd" data-kind="more" data-title="OECD 環境章：實際上是什麼意思">
+<h4>環境管理系統（¶1a–d）</h4>
+<p>誰：企業。做什麼：① 找出並評估環境影響（包括環境影響評估）；② 設<b>可衡量、以科學為基礎</b>的目標；③ 定期查核進度；④ 向大眾和員工揭露資訊。例如：假設一家工廠只寫「我們重視環境」，卻沒有任何可衡量的減排目標，就不符合。</p>
+<h4>預防原則原文</h4>
+<p class="q">“not use the lack of full scientific certainty or pathways as a reason for postponing cost-effective measures to prevent or minimise such damage”</p>
+<p>中文：不要把「科學或影響途徑還不完全確定」當成延後採取符合成本效益的預防措施的理由。假設：某化學物質可能污染地下水，但研究還沒定論，公司不能因此說「等確定再說」。</p>
+<p>這和 UN Global Compact <b>Principle 7</b>「支持預防原則」是同一種精神。</p>
+<h4>有意義地溝通 (meaningful engagement)</h4>
+<p>對象是<b>受環境負面影響</b>的利害關係人。假設：工廠附近居民擔心排放，公司要真的聽、並讓意見影響做法，而不是只發新聞稿。</p>
+<p class="src">OECD Ch. VI pp.33–34；S5 s.18–19；S1 s.44</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#2e9e5b"><h3>做了一件事，怎麼知道有沒有改變世界？</h3>
+<p><b>邏輯模型</b> (<dfn>logic model</dfn>，Mishra 2018) 把一個計畫拆成五格：</p>
+<div class="flow" style="--acc:#2e9e5b"><span><b>Input</b>投入的資源（財務和非財務）</span><i>→</i><span><b>Activities</b>為了達成結果做的行動</span><i>→</i><span><b>Output</b>活動的衡量、每項活動的目標</span><i>→</i><span><b>Outcome</b>比達標再進一步：計畫預期的各種後果</span><i>→</i><span><b>Impact</b>所有投入和活動的<b>長期</b>、<b>預期和非預期</b>後果</span></div>
+<p class="fun">煮一鍋湯：食材和錢（input）→ 煮（activities）→ 煮出 10 碗（output）→ 大家吃飽了（outcome）→ 長期大家變健康，也可能有人吃了過敏（impact，包括沒預期到的）。</p>
+<p class="src">S5 s.24；煮湯是比喻，不是投影片內容</p>
+</div>
+
+<div class="sec" style="--acc:#e0573a"><h3>考試會怎麼考？</h3>
+<div class="kd"><h4>考點</h4><ul>
+<li>IRO 和 MT 的定義；impacts vs risks and opportunities（後者含 dependencies）。</li>
+<li>雙重重大性：兩個維度、兩個方向、通常從 impacts 開始，但也可能有無關影響的風險機會。</li>
+<li>Impact materiality：actual or potential、positive or negative、people or the environment、short-, medium- or long-term。</li>
+<li>Financial materiality：triggers or could reasonably be expected to trigger material financial effects。</li>
+<li>OECD 環境：六種影響、full life cycle 的管理系統、預防原則、應變計畫、員工訓練、公共政策。</li>
+<li>Logic model 五格順序；impact ＝ 長期、包含非預期。</li>
+</ul></div>
+<div class="trap2"><h4>常見陷阱</h4><ul>
+<li>方向對調：impact materiality 是「公司對世界」，不是「對公司財務」。</li>
+<li>「只看負面影響」→ 錯，正面和負面都算。</li>
+<li>「只看實際發生的」→ 錯，潛在的也算。</li>
+<li>「必須從財務重大性開始」→ 錯，通常從 impacts 開始。</li>
+<li>Output 不等於 impact：「種了幾棵樹」只是 output。</li>
+<li>「impact 只包括預期的結果」→ 錯，包含 unintended。</li>
+</ul></div>
+</div>
+
+<a class="drill" href="https://finnli0410.github.io/sdm-quiz-drill/" target="_blank" rel="noopener">▶ 讀完去刷題：題庫第 5 章 Double Materiality · Env IRO · Logic Model<small>打開題庫後點第 5 章（題庫沒有直接跳章的連結）</small></a>
+</section>
+<section class="unit" id="c7" data-title="單元 7｜社會影響與人權">
+<div class="uhead" data-noaudit style="background:linear-gradient(135deg,#c2410c,#ea7a45)"><div class="badge" style="color:#c2410c"><small>單元</small><b>7</b></div><h2>社會影響衡量與人權 <span class="en">San Pedro &amp; Ballesteros · Theory of Change · OECD Human rights</span></h2></div>
+<div class="mind"><h3>讀這一單元的心態</h3>
+<p>上一單元問「什麼議題重大」；這一單元問「你到底改變了別人的生活多少」，以及企業在人權上的責任。讀物 San Pedro &amp; Ballesteros 是重點，它的定義和「三個要素」「六個障礙」很好出題。</p></div>
+<div class="hook"><b>先講個故事</b>Grameen Danone 賣兒童優格，但它年底不是看賺多少錢，而是數<b>今年有多少孩子脫離營養不良</b>。這就是「衡量影響」的精神：成績單上寫的是人的改變，不是營收。<span class="src">Yunus Intro p.xviii</span></div>
+
+<div class="sec" style="--acc:#c2410c"><h3>「社會與環境影響」怎麼定義？</h3>
+<p>San Pedro &amp; Ballesteros（2021）：影響是某個活動、專案、計畫或政策，對<b>人和地球</b>造成、而且對人類處境有<b>長期效果</b>的改變。這些改變可以衡量；可以是<b>正面或負面、有意或無意、有形或無形</b>。<span class="src">San Pedro p.10；S6 s.10</span></p>
+<p class="mn">三組對比「正負、有意無意、有形無形」，再加一個「長期」。</p>
+<p>三個亮點：① 加上「環境」，強調人和地球的雙重面向；② <b>長期</b>：影響需要時間；③ 明說<b>負面</b>改變：就算想做好事，也可能傷到某些人，說清楚才能預防。另外，利害關係人要放在<b>中心</b>。<span class="src">pp.10–11</span></p>
+</div>
+
+<div class="sec" style="--acc:#c2410c"><h3>衡量和管理影響 (IMM) 要做什麼？</h3>
+<p><b>影響衡量與管理</b> (<dfn>IMM</dfn>，impact measurement and management)：和<b>利害關係人一起</b>選定指標並量化，用來衡量人和地球經歷的改變，以及<b>行動者對這些改變貢獻了多少</b>；量出來的學習要<b>拿來指導公司的行動和管理</b>。<span class="src">San Pedro p.14；S6 s.11</span></p>
+<p>三個要素：① <b>利害關係人在中心</b>（指標一起選）；② <b>貢獻</b> (<i>contributions</i>)：只算真的是你造成的改變；③ <b>目的是管理</b>：量了不用，等於白量。<span class="src">pp.14–15</span></p>
+<p class="fun">IMM 像健身 App：教練和你一起定目標（利害關係人在中心）、只算你自己做的運動（貢獻）、看完數據要改菜單（管理），不是量完截圖就結束。</p>
+<div class="pops"><button class="pop more" data-pop="m7-imm"><span class="k">看詳細說明</span>為什麼要做、六個障礙、兩條死路 ▸</button><button class="pop more" data-pop="m7-def"><span class="k">看原文</span>影響和 IMM 的英文原句 ▸</button></div>
+<template id="m7-imm" data-kind="more" data-title="IMM：為什麼、難在哪、怎麼搞砸（San Pedro pp.13–18）">
+<h4>為什麼要做（pp.15–16）</h4>
+<ul><li>朝<b>社會契約</b>邁進一步（企業對社會的交代）；</li><li>持續改善；</li><li>更有可信度、更負責；</li><li>更有效率地使用資源；</li><li>比較容易拿到資金（資金會流向影響看得見的地方）；</li><li>讓社會經濟更穩健。</li></ul>
+<h4>六個障礙（pp.17–18）</h4>
+<ol><li>利害關係人的辨識和參與；</li>
+<li><b>歸因與貢獻</b> (<i>attribution and contribution</i>)：改變到底是不是你造成的？可以用<b>情境法</b>：想像「如果沒有你，會怎樣」；</li>
+<li>沒有共同的衡量標準；</li><li>資料不足；</li><li>沒有衡量的文化；</li><li>資源不足。</li></ol>
+<p class="mn">「人、因、標、料、文、錢」。</p>
+<h4>兩條死路（p.13）</h4>
+<ul><li><b>影響漂白</b> (<dfn>impact washing</dfn>)：誇大或假裝有影響。累積下來會傷害投資人和消費者的信任，產生骨牌效應。</li>
+<li><b>短期思維</b> (<i>short-term approach</i>)：要快、要急，和社會環境改變需要的時間不相容，結果財務獲利壓過另外兩個面向。</li></ul>
+<p>同一頁的圖也列出「只看產品或結果、不看影響」(<i>focused on the product or result and not on the impact</i>) 這個阻礙，跟單元 6 的 output ≠ impact 是同一個意思。</p>
+</template>
+<template id="m7-def" data-kind="more" data-title="原文（San Pedro & Ballesteros；S6 s.10–11）">
+<p class="q">Impacts: “changes that affect persons as well as the planet, due to a specific activity, project, programme or policy and which have a long-term effect on human conditions. These changes may be measured, they may be positive or negative, intentional or unintentional, tangible or intangible.”</p>
+<p>中文：因為某個活動、專案、計畫或政策，影響人和地球、並對人類處境有長期效果的改變。可以衡量，可正可負、有意無意、有形無形。</p>
+<p class="q">IMM: “The identification and quantification of agreed-upon metrics with the stakeholders which enables us to measure the changes experienced both by persons and the planet, due to a specific activity, project, programme or policy, and the degree to which the agent contributes to these changes. This generates a learning that must govern the company’s actions and which determines the management of the intervention.”</p>
+<p>中文：和利害關係人協議出指標、加以辨識和量化，用來衡量人和地球經歷的改變，以及行動者對這些改變的貢獻程度。由此產生的學習必須主導公司的行動，並決定這個介入怎麼管理。</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#c2410c"><h3>「改變理論」在說什麼？</h3>
+<p><b>改變理論</b> (<dfn>Theory of Change</dfn>，Mishra 2018)：說清楚<b>打算做什麼</b>（「如果」那部分）和<b>預期帶來什麼改變</b>（「那麼」那部分）；也就是一個「有時間限制的介入，在某個情境中<b>如何、為什麼</b>會有效」的理論；也是投資人、中介、執行單位帶來正向改變的敘事。<span class="src">S6 s.12</span></p>
+<p class="fun">假設：「如果我每天背 10 個定義，那麼考試會多對 10 題，因為定義題佔大多數。」有 if、有 then、有「為什麼」，就是一個 Theory of Change。</p>
+<p>和邏輯模型的差別：邏輯模型是<b>五格流程圖</b>（做了什麼、產出什麼）；改變理論多問一句<b>為什麼會有效</b>。</p>
+</div>
+
+<div class="sec" style="--acc:#c2410c"><h3>OECD 人權章：國家和企業怎麼分工？</h3>
+<p><b>國家有保護人權的義務</b> (<i>duty to protect</i>)；<b>企業應該尊重人權</b>，具體是（S6 s.15；OECD Ch. IV p.25）：</p>
+<ol><li>尊重人權；</li><li>自己的活動<b>不要造成或促成</b>負面影響，發生了要處理；</li><li>經由商業關係<b>直接相連</b>的影響，就算自己沒促成，也要設法預防或減緩；</li><li>有<b>公開的人權政策承諾</b>；</li><li>做<b>人權盡職調查</b>；</li><li>自己造成或促成的，要提供或配合正當程序進行<b>補救</b> (<i>remediation</i>)。</li></ol>
+<p class="fun">國家是警察（protect），企業是住戶（respect）。警察偷懶，不代表住戶就可以亂來。</p>
+<div class="pops"><button class="pop more" data-pop="m7-hr"><span class="k">看詳細說明</span>Commentary ¶41–43：國家不管，企業還是要做 ▸</button></div>
+<template id="m7-hr" data-kind="more" data-title="OECD 人權章 Commentary ¶41–43">
+<ul>
+<li><b>¶41</b>：這一章依據聯合國「保護、尊重、補救」框架 (<i>Protect, Respect and Remedy Framework</i>)，並和 UNGP、ILO 三方宣言一致。</li>
+<li><b>¶42</b>：企業不論<b>規模、產業、營運情境、所有權和結構</b>，在任何地方營運都應尊重人權。這是企業預期行為的<b>全球標準</b>，<b>獨立於</b>國家有沒有能力或意願履行義務。</li>
+<li><b>¶43</b>：國家不執法、甚至違反國際義務，<b>不會減少</b>對企業尊重人權的期待。當地法律和國際人權衝突時，企業要在不違法的前提下，盡最大可能尊重人權。</li>
+</ul>
+<h4>實際上是什麼意思</h4>
+<p>假設一家公司在一個不保障工會權利的國家設廠：它不能說「當地法律沒要求，所以我不用管」。在不違反當地法律的範圍內，它還是要盡量尊重工人的權利。</p>
+<p class="src">OECD Ch. IV Commentary ¶41–43</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#e0573a"><h3>考試會怎麼考？</h3>
+<div class="kd"><h4>考點</h4><ul>
+<li>影響的定義：人和地球、長期、可衡量、正負／有意無意／有形無形。</li>
+<li>IMM：和利害關係人協議指標、衡量改變和貢獻程度、用來管理；三個要素。</li>
+<li>為什麼做 IMM、六個障礙（含 attribution and contribution、情境法）、impact washing、short-term。</li>
+<li>Theory of Change：if／then、how and why、time-bound intervention。</li>
+<li>OECD 人權六點；國家 protect、企業 respect；¶42 全球標準、獨立於國家；¶43 國家失職不減少期待。</li>
+</ul></div>
+<div class="trap2"><h4>常見陷阱</h4><ul>
+<li>「影響只指正面、有意的改變」→ 錯。</li>
+<li>「IMM 由公司自己決定指標」→ 錯，要和利害關係人協議。</li>
+<li>「衡量本身就是目的」→ 錯，目的是管理。</li>
+<li>「國家沒執法，企業就不用尊重人權」→ 錯（¶43）。</li>
+<li>「只有大型跨國企業要尊重人權」→ 錯，不論規模（¶42）。</li>
+<li>Theory of Change 和 logic model 別混：前者重點是 if-then 和為什麼。</li>
+</ul></div>
+</div>
+
+<a class="drill" href="https://finnli0410.github.io/sdm-quiz-drill/" target="_blank" rel="noopener">▶ 讀完去刷題：題庫第 6 章 Social Impact · ToC · Human Rights<small>打開題庫後點第 6 章（題庫沒有直接跳章的連結）</small></a>
+</section>
+<section class="unit" id="c8" data-title="單元 8｜治理 Governance">
+<div class="uhead" data-noaudit style="background:linear-gradient(135deg,#4b3fa8,#7a6fd6)"><div class="badge" style="color:#4b3fa8"><small>單元</small><b>8</b></div><h2>治理：公司到底為誰服務？ <span class="en">GOV · due diligence · devoir de vigilance · Manifesto ch.6 · Handy</span></h2></div>
+<div class="mind"><h3>讀這一單元的心態</h3>
+<p>最後一單元問最根本的問題：公司到底是為誰服務的？前半是規則（ESRS 的治理揭露、盡職調查、法國警戒義務法），後半是大辯論（股東 vs 利害關係人、Handy 的「利潤是手段」）。</p>
+<p>重點是分清楚「只要你報告」和「法律要你做」，以及誰（哪一年）說了什麼。</p></div>
+<div class="hook"><b>先講個故事</b>1987 年，藥廠 Merck 決定把治療河盲症的藥 Mectizan <b>免費送出去</b>，因為創辦人的兒子一直堅持「藥是給病人的，不是給利潤的」。Handy 用這種例子說：利潤是手段，不是目的。<span class="src">Handy p.55</span></div>
+
+<div class="sec" style="--acc:#4b3fa8"><h3>ESRS 的治理 (GOV) 要報什麼？</h3>
+<p><b>GOV</b>（ESRS 1 報告區塊）：用來<b>監督、管理、監看</b>影響、風險與機會的治理流程、控制和程序。<span class="src">S7 s.4</span></p>
+<p>ESRS 2 的三個治理揭露，記<b>標題</b>（S7 s.8）：</p>
+<ul><li><b>GOV-1</b>：管理、經營和監督機構（例如董事會）的<b>角色</b>；</li>
+<li><b>GOV-2</b>：提供給這些機構的<b>資訊</b>，以及它們處理了哪些永續議題；</li>
+<li><b>GOV-3</b>：把永續表現納入<b>獎酬制度</b> (<i>incentive schemes</i>)。</li></ul>
+<p class="fun">GOV-1 誰坐在駕駛座；GOV-2 駕駛看到哪些儀表；GOV-3 開得環保有沒有獎金。</p>
+<div class="pops"><button class="pop more" data-pop="m8-gov"><span class="k">看詳細說明</span>注意：S7 s.8 的引文錯位一格 ▸</button></div>
+<template id="m8-gov" data-kind="more" data-title="S7 s.8 的錯位">
+<p>投影片每個標題底下的引文，看起來往下錯了一格：例如「把永續表現納入獎酬制度」那句放在 GOV-2 底下，GOV-1 底下放的是「機構怎麼被告知永續議題」，GOV-3 底下放的卻是盡職調查的對照表。</p>
+<p>考試請以<b>標題</b>為準：GOV-1 角色、GOV-2 資訊、GOV-3 獎酬。（標題和 S2 s.19 的清單一致；那張清單本身標 N/A。）</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#4b3fa8"><h3>盡職調查：ESRS、OECD、法國法律各要你做多少？</h3>
+<p><b>ESRS 1 的定義</b>：公司<b>找出、預防、減緩</b>對環境和人的實際與潛在負面影響，並<b>交代</b>怎麼處理的流程 (<i>identify, prevent, mitigate and account for</i>)。範圍包括<b>自身營運和上下游價值鏈</b>（含產品、服務、商業關係）；是<b>持續的做法</b>，可能促使公司改策略、商業模式、商業關係；流程寫在 UNGP 和 OECD 準則裡；結果會<b>影響</b>重大 IRO 的評估。<span class="src">S7 s.5–6</span></p>
+<p>最重要的一句：<i>“ESRS do not impose any conduct requirements in relation to due diligence”</i>，也就是 ESRS <b>不規定</b>你怎麼做盡職調查，只要你<b>報告</b>。<span class="src">S7 s.6</span></p>
+<p><b>OECD 一般原則</b>：做以風險為基礎的盡職調查（同樣的四個動詞）。<span class="src">S7 s.11</span></p>
+<p><b>法國警戒義務法</b> (<i>Devoir de vigilance</i>，2017/2/21)：母公司和發包企業要為<b>分包商和供應商</b>在人權、基本自由、人身健康安全、環境上的做法負責，而且必須<b>公布並執行</b>「警戒計畫」(<i>plan de vigilance</i>)。<span class="src">S7 s.12</span></p>
+<div class="ladder"><div class="a2"><b>ESRS／OECD</b>ESRS：要揭露，但不規定怎麼做。OECD：國際標準，沒有法律拘束力。</div><div class="a1"><b>法國 devoir de vigilance</b>法律義務：要有計畫，還要執行。</div></div>
+<p class="fun">ESRS 是「把你的健身紀錄交出來」；法國法律是「你一定要有健身計畫，而且要真的去練」。</p>
+</div>
+
+<div class="sec" style="--acc:#4b3fa8"><h3>公司是股東的，還是大家的？</h3>
+<p><b>Manifesto for Social Progress 第 6 章</b>說公司治理有兩個爭議點：① 經理人和股東之間的<b>權力平衡</b>；② 其他利害關係人的利益在治理裡<b>是否正當</b>。<span class="src">S7 s.14</span></p>
+<div class="ladder"><div class="a1"><b>Friedman (1970)</b>公司目的是服務<b>股東</b>利益。</div><div class="a2"><b>Freeman (1984)</b>經理人要<b>平衡多元利害關係人</b>的利益。</div></div>
+<p><b>代理理論</b> (<dfn>agency theory</dfn>，Jensen &amp; Meckling 1976) 後來成為主流：股東是公司的<b>主人</b> (<i>owners</i>)，經理人是他們的<b>代理人</b> (<i>agents</i>)；公司是<b>單一目的</b>組織，就是讓股東的投資報酬最大；天平偏向資本。<span class="src">S7 s.15</span></p>
+<p class="fun">代理理論：股東是房東，經理人是房仲，房仲唯一的工作就是幫房東賺最多。</p>
+<p>改革方向（S7 s.20–21）：股東比較像<b>投資人</b>而不是主人（Stout 2012）；公司應該更像服務多元利害關係人的<b>公共財</b> (<i>commons</i>)；董事會由各利害關係人代表組成；把多元利益或共同利益寫進公司目的，例如<b>公益公司</b> (<dfn>Benefit corporation</dfn>)；還有其他組織形式：合作社、合夥、社會企業、共享經濟、平台。</p>
+<p class="mn">年份順序：Friedman <b>70</b> → Jensen &amp; Meckling <b>76</b> → Freeman <b>84</b> → Handy <b>02</b> → Stout <b>12</b>。</p>
+</div>
+
+<div class="sec" style="--acc:#4b3fa8"><h3>Handy：企業到底為了什麼存在？</h3>
+<p>Handy（HBR 2002）：<b>利潤是手段，不是目的</b>。企業的目的不是賺錢就結束，而是<b>賺錢好讓企業能做更多、更好的事</b>，那個「事」才是企業存在的真正理由。<span class="src">S7 s.26；Handy p.51</span></p>
+<p class="fun">人要吃飯才能活，但如果活著只為了吃，就有點噁心了。把股東的需要當目的，就是把「必要條件」誤當成「充分條件」。（Handy 自己的比喻）</p>
+<p>企業要認真看待三件事：<b>不傷害</b> (<i>doing no harm</i>)、<b>永續</b> (<i>sustainability</i>)、<b>做得比法律要求更多</b>（因為「法律永遠落後於最佳實務」）。新的企業目的：用商品和服務<b>服務公共利益</b>，叫<b>貢獻倫理</b> (<i>contribution ethic</i>)。<span class="src">S7 s.27；Handy pp.53–54</span></p>
+<div class="pops"><button class="pop case" data-pop="c8-handy"><span class="k">案例</span>Handy 讀物的名句和例子：Merck、Unilever、Citicorp ▸</button><button class="pop more" data-pop="m8-handyq"><span class="k">看原文</span>Handy 的英文原句 ▸</button></div>
+<template id="c8-handy" data-kind="case" data-title="Handy, “What’s a business for?”（HBR 2002）">
+<h4>股東其實是賭客？</h4><p>Handy 說大部分股東更準確的稱呼是<b>投資人，甚至是賭客</b> (<i>“investors, perhaps even gamblers”</i>)：他們沒有擁有者的驕傲和責任，只是為了錢。<span class="src">p.51</span></p>
+<h4>試金石問題</h4><p>對任何組織問一句：「如果它不存在，我們會發明它嗎？」答案只能是「只要它能做得比別人更好、更有用」，而利潤是達成那個更大目的的手段。<span class="src">p.52</span></p>
+<h4>員工不是成本</h4><p>法律和會計把員工記成<b>成本</b>而不是資產；但 <i>“A good business is a community with a purpose”</i>（好企業是一個有目的的社群），而社群不是被誰「擁有」的。<span class="src">p.52</span></p>
+<h4>德國憲法</h4><p><i>“Property imposes duties.”</i>（財產帶有義務）其使用也應服務公共福祉。美國憲法沒有這種條文。<span class="src">p.54</span></p>
+<h4>Merck</h4><p>1987 年免費送出治療河盲症的 Mectizan，延續「藥是給病人的，不是給利潤的」核心價值。<span class="src">p.55</span></p>
+<h4>Unilever 和 Citicorp 在印度</h4><p>Unilever 重新思考冷藏技術，讓冰淇淋在印度一份只要兩美分；Citicorp 讓只有 25 美元可投資的人也能用金融服務。兩家公司都賺錢，但驅動力是服務被忽略的消費者。<i>“Profit often comes from progress.”</i>（利潤常常來自進步）<span class="src">p.55</span></p>
+<h4>考試怎麼用</h4><p>Handy 的立場：利潤是手段；股東更像投資人；做得比法律更多；貢獻倫理；用 outcomes for others 衡量成功。這些例子也可以拿來連 BoP（單元 4）。</p>
+</template>
+<template id="m8-handyq" data-kind="more" data-title="Handy 原文（S7 s.26；Handy pp.51–54）">
+<p class="q">“The purpose of a business, in other words, is not to make a profit, full stop. It is to make a profit so that the business can do something more or better. That ‘something’ becomes the real justification for the business. Owners know this. Investors needn’t care.”</p>
+<p>中文：企業的目的不是賺錢就結束，而是賺錢好讓企業做更多或更好的事；那件「事」才是企業存在的真正理由。擁有者懂這點，投資人不必在乎。</p>
+<p class="q">“The law always lags behind best practice.”</p>
+<p>中文：法律永遠落後於最佳實務，所以企業要主動做到比法律更多。</p>
+<p class="q">“measure success in terms of outcomes for others as well as for ourselves”</p>
+<p>中文：用「對別人和對自己的成果」來衡量成功。</p>
+</template>
+</div>
+
+<div class="sec" style="--acc:#e0573a"><h3>考試會怎麼考？</h3>
+<div class="kd"><h4>考點</h4><ul>
+<li>GOV 定義；GOV-1 角色、GOV-2 資訊、GOV-3 獎酬。</li>
+<li>ESRS 盡職調查：identify, prevent, mitigate, account for；自身營運＋價值鏈；持續的做法；informs IRO 評估；<b>不 impose conduct requirements</b>。</li>
+<li>法國 devoir de vigilance：2017、分包商和供應商、人權／基本自由／健康安全／環境、公布並執行 plan de vigilance。</li>
+<li>Manifesto 第 6 章：兩個爭議點、Friedman 1970 vs Freeman 1984、agency theory 1976、Stout 2012、commons、Benefit corporation。</li>
+<li>Handy：profits are the means; doing no harm／sustainability／more than legally required; contribution ethic。</li>
+</ul></div>
+<div class="trap2"><h4>常見陷阱</h4><ul>
+<li>「ESRS 規定公司怎麼做盡職調查」→ 錯，只要求揭露。</li>
+<li>「盡職調查只看自身營運」→ 錯，包括上下游價值鏈。</li>
+<li>Friedman 和 Freeman 對調；Jensen &amp; Meckling 的年份（1976）。</li>
+<li>「代理理論把股東看成投資人」→ 錯，看成 owners；說股東更像投資人的是 Stout 2012 和 Handy。</li>
+<li>「Handy 主張企業不該賺錢」→ 錯，利潤是必要的手段。</li>
+<li>GOV-3 是獎酬制度，不要被 S7 s.8 錯位的引文騙。</li>
+</ul></div>
+</div>
+
+<a class="drill" href="https://finnli0410.github.io/sdm-quiz-drill/" target="_blank" rel="noopener">▶ 讀完去刷題：題庫第 7 章 Governance · Due Diligence · Handy<small>打開題庫後點第 7 章（題庫沒有直接跳章的連結）</small></a>
+</section>
+<section class="unit" id="mix" data-title="別搞混：高頻混淆總表">
+<div class="uhead" data-noaudit style="background:linear-gradient(135deg,#b23a1f,#e0573a)"><div class="badge" style="color:#b23a1f"><small>總</small><b>混</b></div><h2>別搞混：高頻混淆總表 <span class="en">Master comparison</span></h2></div>
+<div class="mind"><h3>讀這一單元的心態</h3>
+<p>多選題最愛把兩個很像的東西擺在一起。每一列左右兩邊都可能是正確選項，也可能是陷阱。考前把這張表從頭掃一遍，看到左邊能說出右邊。</p></div>
+<div class="sec" style="--acc:#b23a1f"><h3>一張表分清楚</h3>
+<table class="sumt">
+<tr><th>容易混的</th><th>A</th><th>B</th></tr>
+<tr><td>影響重大性 vs 財務重大性</td><td>公司 → 人與環境（實際／潛在、正／負）</td><td>永續議題 → 公司財務（引發或可合理預期引發重大財務影響）</td></tr>
+<tr><td>impacts vs risks &amp; opportunities</td><td>用影響重大性評估找出</td><td>財務風險與機會，含對資源的 dependencies</td></tr>
+<tr><td>造成／促成 vs 直接相連</td><td>avoid，發生了要 address、參與補救</td><td>seek to prevent or mitigate，責任不轉移</td></tr>
+<tr><td>受影響者 vs 報告使用者（ESRS）</td><td>利益被公司活動和價值鏈影響的人</td><td>投資人、債權人＋商業夥伴、工會、NGO、政府、分析師、學者</td></tr>
+<tr><td>籠統 vs 具體利害關係人</td><td>類別（「政府」）</td><td>真正出手的機構（EPA、OSHA…）</td></tr>
+<tr><td>Rational vs Process vs Transactional</td><td>辨識分類、畫地圖；流程（方向→方案→預算→控制→結構）</td><td>實際互動、currencies、雙贏</td></tr>
+<tr><td>Stake vs Power</td><td>equity／market／influencer（kibitzer）</td><td>voting／economic／political</td></tr>
+<tr><td>Output vs Outcome vs Impact</td><td>Output：活動的衡量；Outcome：再進一步的預期後果</td><td>Impact：長期、預期和非預期</td></tr>
+<tr><td>Logic model vs Theory of Change</td><td>五格流程</td><td>if／then，how and why</td></tr>
+<tr><td>影響 vs IMM（San Pedro）</td><td>人和地球的長期改變</td><td>和利害關係人協議指標 → 量化改變與貢獻 → 用來管理</td></tr>
+<tr><td>Scope 1 vs 2 vs 3</td><td>1 自有設施車輛；2 買來的電、蒸汽、暖氣冷氣</td><td>3 其他所有上下游（含售出產品的使用、投資）</td></tr>
+<tr><td>CSV vs BoP vs 社會企業</td><td>CSV：經濟＋社會價值，不是慈善；BoP：窮人是跨國企業的商機，以量補價</td><td>社會企業：不分紅、只拿回本金、要賺錢、目的是社會目標</td></tr>
+<tr><td>LCA vs ecodesign</td><td>LCA：評估整個生命週期的影響（工具）</td><td>Ecodesign：用 LCA 結果在設計階段降低和轉移影響（創新框架）</td></tr>
+<tr><td>Global Compact vs UNGP vs OECD</td><td>GC 1999：10 原則；UNGP 2011：Respect, Protect, Remedy，國家和企業</td><td>OECD 2023：無法律拘束力，企業和投資人，NCPs</td></tr>
+<tr><td>國家 vs 企業（人權）</td><td>國家：duty to protect</td><td>企業：respect，獨立於國家是否履行</td></tr>
+<tr><td>CSRD vs ESRS</td><td>CSRD：誰要報（指令）</td><td>ESRS：報什麼、怎麼報（準則）</td></tr>
+<tr><td>ESRS 盡職調查 vs 法國法</td><td>ESRS：只揭露，不規定做法</td><td>Devoir de vigilance 2017：法定、公布並執行 plan de vigilance</td></tr>
+<tr><td>Friedman vs Freeman</td><td>1970：服務股東</td><td>1984：平衡多元利害關係人</td></tr>
+<tr><td>Owners vs investors</td><td>代理理論：股東是 owners，經理是 agents</td><td>Stout 2012／Handy：股東更像 investors（甚至 gamblers）</td></tr>
+<tr><td>Brundtland 的極限</td><td>不是絕對的極限</td><td>是技術、社會組織和生物圈吸收能力的限制</td></tr>
+</table>
+<p class="src">出處見各單元。</p>
+</div>
+<a class="drill" href="https://finnli0410.github.io/sdm-quiz-drill/" target="_blank" rel="noopener">▶ 去刷題：題庫第 8 章 Cases &amp; Scenarios<small>情境應用題最考「分不分得清」，打開題庫後點第 8 章</small></a>
+</section>
+<section class="unit" id="check" data-title="考前 10 分鐘清單">
+<div class="uhead" data-noaudit style="background:linear-gradient(135deg,#4b5563,#8a95a0)"><div class="badge" style="color:#4b5563"><small>考</small><b>前</b></div><h2>考前 10 分鐘清單 <span class="en">10-minute pre-exam checklist</span></h2></div>
+<div class="mind"><h3>讀這一單元的心態</h3>
+<p>考前最後 10 分鐘，不要再讀新東西。點一下就打勾，全部勾完就進場。</p></div>
+<div class="sec" style="--acc:#4b5563"><h3>技術和規則</h3>
+<ul class="chkl">
+<li>電腦有電、Safe Exam Browser 能打開（先跑過 Moodle 上的 SEB Test）。</li>
+<li>準時到：課程說明寫遲到可能算缺席或總成績扣 1 分（p.34）。</li>
+<li>進 Moodle 先看考卷說明：到底有沒有倒扣？沒寫清楚就照書面規則，有把握才勾。</li>
+<li>每題都可能不只一個答案；每個選項獨立判斷。60 題 60 分鐘，卡住先跳，最後再回來。</li>
+</ul></div>
+<div class="sec" style="--acc:#4b5563"><h3>最後掃一遍的 10 個定義</h3>
+<ul class="chkl">
+<li>Brundtland：needs of the present／without compromising／future generations；極限不是絕對的；process of change。</li>
+<li>CSR：not legally required ＋ benefit others。</li>
+<li>造成／促成 → avoid＋補救；直接相連 → prevent or mitigate。</li>
+<li>OECD：non legally binding、企業和投資人、NCPs；國家 protect、企業 respect。</li>
+<li>CSRD 誰要報、ESRS 怎麼報；value chain 只要 material 資訊。</li>
+<li>雙重重大性：公司 → 世界 vs 世界 → 公司荷包；通常從 impacts 開始。</li>
+<li>LCA 四階段；ecodesign 80% 在設計；Scope 1／2／3；CSV／BoP／社會企業（錢去哪）。</li>
+<li>Freeman：can affect or is affected by；三層次；stake × power。</li>
+<li>Logic model 五格；impact 長期含非預期；IMM 三要素；Theory of Change if／then。</li>
+<li>ESRS 盡職調查不規定做法；法國法要 plan de vigilance；Friedman 70／Freeman 84／Jensen &amp; Meckling 76；Handy：利潤是手段。</li>
+</ul></div>
+<a class="drill" href="https://finnli0410.github.io/sdm-quiz-drill/" target="_blank" rel="noopener">▶ 還有時間？用題庫的「只刷錯題」再過一輪<small>打開題庫，點「只刷錯題」</small></a>
+<script>document.addEventListener('click',function(e){var li=e.target.closest&&e.target.closest('.chkl li');if(li)li.classList.toggle('done');});</script>
+</section>
+<script>window.GLOSS={"moodle": {"t": "Moodle", "h": "<p>ESSEC 的線上課程平台，放講義、交作業、考試都在這裡。Final Quizz 就是在 Moodle 的一個測驗頁面上作答。</p>"}, "seb": {"t": "Safe Exam Browser（SEB）", "h": "<p>考試專用的瀏覽器，開了之後電腦只能看考卷，不能開別的網頁或檔案。</p><p>Moodle 上有一個「Safe Exam Browser Test」小測驗，考前先用它確認你的電腦能順利打開，免得當天卡住。</p>"}, "ipcc": {"t": "IPCC（政府間氣候變遷專門委員會）", "h": "<p>Intergovernmental Panel on Climate Change，聯合國底下整理氣候科學的機構，定期出版評估報告。課堂引用的是它 2022 年關於衝擊、調適和脆弱性的報告。</p>"}, "brundtland": {"t": "Brundtland 報告（Our Common Future, 1987）", "h": "<p>聯合國世界環境與發展委員會 (World Commission on Environment and Development) 1987 年的報告，主席是挪威前總理 Gro Harlem Brundtland，所以叫 Brundtland 報告。注意拼法有 u。</p><p>課程指定讀第一章 “From one earth to one world” 的第 1–46 段。永續發展的經典定義就出自這裡（¶27）。</p>"}, "bill-hr": {"t": "International Bill of Human Rights（國際人權憲章）", "h": "<p>聯合國三份核心人權文件的合稱：《世界人權宣言》(1948) 和兩份 1966 年的國際公約（公民與政治權利、經濟社會文化權利）。UNGP 和 OECD 說的「國際公認人權」最少就是指這些。</p>"}, "ilo": {"t": "ILO（國際勞工組織）", "h": "<p>International Labour Organization，聯合國負責勞動議題的機構，由政府、雇主、勞工三方組成。它的《工作基本原則與權利宣言》涵蓋結社自由、消除強迫勞動、廢除童工、消除歧視等。</p>"}, "ncp": {"t": "NCPs（National Contact Points，國家聯絡點）", "h": "<p>每個簽署 OECD 準則的國家都要設一個國家聯絡點。它推廣準則，也受理「某家企業違反準則」的申訴，提供調解平台。</p><p>這是 OECD 準則「獨特的執行機制」：準則本身沒有法律拘束力，但有人可以投訴。</p>"}, "issb": {"t": "ISSB（國際永續準則理事會）", "h": "<p>International Sustainability Standards Board，IFRS 基金會底下訂全球永續揭露準則的機構，重點在給投資人看的財務相關永續資訊。</p>"}, "gri": {"t": "GRI（全球報告倡議組織）", "h": "<p>Global Reporting Initiative，歷史最久、全球最多公司採用的永續報告準則，重點在公司對經濟、環境和人的影響。</p><p>ESRS 和 ISSB、GRI 對齊，是為了讓公司不用為不同準則重複報告。</p>"}};</script>
+
+<div class="foot" data-noaudit>SDM 考前讀本 · 依 Prof. Bourdais 課程投影片與指定讀物整理 · 最後更新 2026/12/14</div>
+</main>
+<div class="mdl" id="mdl" role="dialog" aria-modal="true" aria-labelledby="mdl-ttl">
+  <div class="panel">
+    <div class="phd"><div><span class="kind"></span><h3 class="ttl" id="mdl-ttl"></h3></div><button class="x" type="button" aria-label="關閉">×</button></div>
+    <div class="pb"></div>
+  </div>
+</div>
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var nav=$('#nav'), units=$$('.unit');
+units.forEach(function(u){var o=document.createElement('option');o.value=u.id;o.textContent=u.dataset.title;nav.appendChild(o)});
+nav.addEventListener('change',function(){document.getElementById(nav.value).scrollIntoView({behavior:'smooth'})});
+function onScroll(){var h=document.documentElement;var p=h.scrollTop/((h.scrollHeight-h.clientHeight)||1);$('#prog').style.width=(p*100).toFixed(1)+'%';
+ var cur=units[0];units.forEach(function(u){if(u.getBoundingClientRect().top<130)cur=u});if(cur&&nav.value!==cur.id)nav.value=cur.id;}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+$('#lb-both').onclick=function(){document.body.classList.remove('zh-only');this.classList.add('on');$('#lb-zh').classList.remove('on')};
+$('#lb-zh').onclick=function(){document.body.classList.add('zh-only');this.classList.add('on');$('#lb-both').classList.remove('on')};
+/* popup */
+var m=$('#mdl'),pb=$('.pb',m),tt=$('.ttl',m),kd=$('.kind',m),xb=$('.x',m),last=null;
+var KIND={'case':'案例','more':'詳細說明','term':'名詞解釋'};
+function show(kind,title,fill,btn){last=btn||null;m.className='mdl open k-'+kind;kd.textContent=KIND[kind]||'';tt.textContent=title;
+ pb.innerHTML='';fill(pb);pb.scrollTop=0;document.body.classList.add('mdl-open');xb.focus();}
+function openPop(id,btn){var t=document.getElementById(id);if(!t)return;var kind=t.getAttribute('data-kind')||'case';
+ show(kind,t.getAttribute('data-title'),function(el){el.appendChild(document.importNode(t.content,true));},btn);}
+function openTerm(key,btn){var g=(window.GLOSS||{})[key];if(!g){console.warn('missing glossary term',key);return;}
+ show('term',g.t,function(el){el.innerHTML=g.h;},btn);}
+window.openTerm=openTerm;
+function closePop(){if(!m.classList.contains('open'))return;m.className='mdl';document.body.classList.remove('mdl-open');if(last)last.focus();}
+window.openPop=openPop;
+document.addEventListener('click',function(e){if(!e.target.closest)return;var b=e.target.closest('[data-pop]');if(b){e.preventDefault();openPop(b.getAttribute('data-pop'),b);return;}
+ var t=e.target.closest('[data-term]');if(t){e.preventDefault();openTerm(t.getAttribute('data-term'),t);}});
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.getAttribute&&e.target.getAttribute('data-term')){e.preventDefault();openTerm(e.target.getAttribute('data-term'),e.target);}});
+m.addEventListener('click',function(e){if(e.target===m)closePop();});
+xb.addEventListener('click',closePop);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closePop();});
+})();
+</script>
+</body>
+</html>
